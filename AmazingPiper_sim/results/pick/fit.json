@@ -1,0 +1,236 @@
+{
+  "orange": {
+    "center_m": [
+      0.35051948586468346,
+      0.05644014395353121,
+      -0.0008100415560441509
+    ],
+    "side_mm": 28.379916887911698,
+    "yaw_mod90_deg": 2.197202157754681,
+    "silhouette_iou": 0.9506641366223909,
+    "median_depth_error_mm": 13.807990803461012,
+    "depth_inliers_5mm": 0.1517509727626459,
+    "mode": "silhouette_only",
+    "faces": {
+      "x": {
+        "interior": 0,
+        "valid": 0,
+        "coverage": 0.0,
+        "confidence": 0.0
+      },
+      "y": {
+        "interior": 292,
+        "valid": 292,
+        "coverage": 1.0,
+        "bias_mm": 9.115034656247245,
+        "mad_sigma_mm": 7.614988129565526,
+        "confidence": 0.0021263437286498346
+      },
+      "top": {
+        "interior": 469,
+        "valid": 469,
+        "coverage": 1.0,
+        "bias_mm": 15.494086532909733,
+        "mad_sigma_mm": 5.5577812145590615,
+        "confidence": 5.15729419447309e-05
+      }
+    },
+    "depth_support": 0.000627509804025127,
+    "temporal": true,
+    "delta_xy_mm": [
+      0.0,
+      0.0
+    ],
+    "valid_pixels": 1028,
+    "motion_allowed": false,
+    "planning": "cube_inconsistent"
+  },
+  "red": {
+    "center_m": [
+      0.44206206548547394,
+      0.022259996302216013,
+      -0.0005994335566139371
+    ],
+    "side_mm": 28.801132886772123,
+    "yaw_mod90_deg": 11.332291953795178,
+    "silhouette_iou": 0.9587548638132296,
+    "median_depth_error_mm": 14.280797622770624,
+    "depth_inliers_5mm": 0.17038216560509553,
+    "mode": "silhouette_only",
+    "faces": {
+      "x": {
+        "interior": 108,
+        "valid": 108,
+        "coverage": 1.0,
+        "bias_mm": 7.361206756191452,
+        "mad_sigma_mm": 5.153752160972672,
+        "confidence": 0.014346209573378533
+      },
+      "y": {
+        "interior": 298,
+        "valid": 298,
+        "coverage": 1.0,
+        "bias_mm": 2.2243772962135533,
+        "mad_sigma_mm": 8.302448338909324,
+        "confidence": 0.06309874361759164
+      },
+      "top": {
+        "interior": 566,
+        "valid": 566,
+        "coverage": 1.0,
+        "bias_mm": 16.35705253518377,
+        "mad_sigma_mm": 2.239588589878534,
+        "confidence": 0.0001234019866367201
+      }
+    },
+    "depth_support": 0.01626008101624488,
+    "temporal": true,
+    "delta_xy_mm": [
+      0.0,
+      0.0
+    ],
+    "valid_pixels": 1256,
+    "motion_allowed": false
+  },
+  "blue": {
+    "center_m": [
+      0.43679272289549725,
+      0.1417224724545383,
+      -0.0006846079588408854
+    ],
+    "side_mm": 28.63078408231823,
+    "yaw_mod90_deg": -40.784186876598994,
+    "silhouette_iou": 0.96512641673932,
+    "median_depth_error_mm": 4.010661684665795,
+    "depth_inliers_5mm": 0.597864768683274,
+    "mode": "adaptive",
+    "faces": {
+      "x": {
+        "interior": 116,
+        "valid": 116,
+        "coverage": 1.0,
+        "bias_mm": -5.807179387908312,
+        "mad_sigma_mm": 7.286512209094991,
+        "confidence": 0.023996095844485702
+      },
+      "y": {
+        "interior": 260,
+        "valid": 260,
+        "coverage": 1.0,
+        "bias_mm": 4.874952327993065,
+        "mad_sigma_mm": 2.3208333730790036,
+        "confidence": 0.11838827867329572
+      },
+      "top": {
+        "interior": 434,
+        "valid": 434,
+        "coverage": 1.0,
+        "bias_mm": -0.47475619857384466,
+        "mad_sigma_mm": 3.946089427243266,
+        "confidence": 0.26317674380517886
+      }
+    },
+    "depth_support": 0.13147972098261998,
+    "temporal": true,
+    "delta_xy_mm": [
+      0.12363317302777066,
+      0.19824195938555889
+    ],
+    "valid_pixels": 1124,
+    "motion_allowed": false
+  },
+  "purple": {
+    "center_m": [
+      0.38952780241433055,
+      0.15100349330824395,
+      -0.000681350900938028
+    ],
+    "side_mm": 28.637298198123943,
+    "yaw_mod90_deg": 15.87302233185445,
+    "silhouette_iou": 0.9435336976320583,
+    "median_depth_error_mm": 9.974093191159938,
+    "depth_inliers_5mm": 0.18400770712909442,
+    "mode": "silhouette_only",
+    "faces": {
+      "x": {
+        "interior": 76,
+        "valid": 76,
+        "coverage": 1.0,
+        "bias_mm": 2.6836314804279393,
+        "mad_sigma_mm": 6.973692037281866,
+        "confidence": 0.1489984873733623
+      },
+      "y": {
+        "interior": 285,
+        "valid": 285,
+        "coverage": 1.0,
+        "bias_mm": -0.3906849001178436,
+        "mad_sigma_mm": 8.524697124095141,
+        "confidence": 0.09458422157857485
+      },
+      "top": {
+        "interior": 414,
+        "valid": 414,
+        "coverage": 1.0,
+        "bias_mm": 12.664116378577006,
+        "mad_sigma_mm": 3.32572233175892,
+        "confidence": 0.0008480191127723574
+      }
+    },
+    "depth_support": 0.03721721397202035,
+    "temporal": true,
+    "delta_xy_mm": [
+      0.0,
+      0.0
+    ],
+    "valid_pixels": 1038,
+    "motion_allowed": false
+  },
+  "purple2": {
+    "center_m": [
+      0.5306022185423859,
+      0.08149980853827204,
+      -0.00041258930933282464
+    ],
+    "side_mm": 29.17482138133435,
+    "yaw_mod90_deg": -2.9757723981503403,
+    "silhouette_iou": 0.9623529411764706,
+    "median_depth_error_mm": 5.443848003776286,
+    "depth_inliers_5mm": 0.43990384615384615,
+    "mode": "adaptive",
+    "faces": {
+      "x": {
+        "interior": 61,
+        "valid": 61,
+        "coverage": 1.0,
+        "bias_mm": 2.935534533573314,
+        "mad_sigma_mm": 6.052700228645796,
+        "confidence": 0.1651443319890915
+      },
+      "y": {
+        "interior": 347,
+        "valid": 347,
+        "coverage": 1.0,
+        "bias_mm": 2.2083343082343054,
+        "mad_sigma_mm": 5.603764958485065,
+        "confidence": 0.15898843039138744
+      },
+      "top": {
+        "interior": 541,
+        "valid": 541,
+        "coverage": 1.0,
+        "bias_mm": 6.216146905241193,
+        "mad_sigma_mm": 3.6803370095714816,
+        "confidence": 0.017671706267430438
+      }
+    },
+    "depth_support": 0.05993844766652716,
+    "temporal": true,
+    "delta_xy_mm": [
+      0.05770202088228871,
+      0.1181762960529853
+    ],
+    "valid_pixels": 1248,
+    "motion_allowed": false
+  }
+}

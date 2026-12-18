@@ -1,0 +1,16 @@
+# Local design sources and development records
+/cad/
+/source_models/
+/docs/
+/config/*.json
+!/config/hand_kinematics.json
+/urdf/*.portable.urdf
+/urdf/AmazingPiper_adapter0*.urdf
+
+# Generated files
+/build/
+/install/
+/log/
+/validation/
+__pycache__/
+*.py[cod]

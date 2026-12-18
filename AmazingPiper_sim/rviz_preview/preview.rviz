@@ -1,0 +1,57 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 240; 242; 246
+    Fixed Frame: base_link
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Cell Size: 0.1
+      Plane Cell Count: 20
+    - Class: rviz_default_plugins/RobotModel
+      Name: AmazingPiper
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Durability Policy: Transient Local
+        Value: /preview/robot_description
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/Camera
+      Name: RGB + URDF
+      Enabled: true
+      Image Rendering: background and overlay
+      Overlay Alpha: 0.42
+      Topic:
+        Value: /preview/image_raw
+        Reliability Policy: Reliable
+        Depth: 2
+      Visibility:
+        Grid: false
+        AmazingPiper: true
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 1.05
+      Pitch: 0.45
+      Yaw: -1.2
+      Focal Point:
+        X: 0.06
+        Y: 0.0
+        Z: 0.15
+Window Geometry:
+  Width: 1680
+  X: 10
+  Y: 1140
+  Height: 1120
+  QMainWindow State: 000000ff00000000fd00000001000000000000033e00000460fc0200000002fb000000140052004700420020002b002000550052004400460100000000000002a30000001a00fffffffb000000100044006900730070006c00610079007301000002a9000001b70000001a00ffffff0000034c0000046000000004000000040000000800000008fc00000000

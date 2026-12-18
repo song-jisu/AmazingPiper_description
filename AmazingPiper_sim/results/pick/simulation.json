@@ -1,0 +1,485 @@
+{
+  "motion_allowed": false,
+  "assumed_neutral_hand": true,
+  "mass_g": 65,
+  "side_mm": 30.0,
+  "initial_q_rad": [
+    -0.18395770316020232,
+    0.27225391001859545,
+    -0.2566855730908061,
+    0.8587194452737301,
+    0.41702897147152507,
+    -1.491575832046874
+  ],
+  "xy_mm": [
+    350.38442930182447,
+    56.08425877083804
+  ],
+  "yaw_deg": 1.7549914200937662,
+  "perception": "cube_inconsistent",
+  "trials": [
+    {
+      "yaw_deg": 1.7549914200937662,
+      "offset_mm": 70,
+      "close_deg": 18,
+      "approach_pitch_deg": 21,
+      "lift_pitch_deg": 23,
+      "passed": false,
+      "final_mm": 72.06429323846933,
+      "min_hold_mm": 72.06429323846933,
+      "max_loop_mm": 0.1820409305001121,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        0.4479527219929619,
+        0.4507346277529805
+      ],
+      "finger_mean_N": [
+        0.44795272199296216,
+        0.0,
+        0.0,
+        0.4507346277529808
+      ],
+      "finger_fraction": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "contact_centers_object_mm": [
+        [
+          14.72423444565253,
+          -3.575467048017648,
+          2.38141254556072
+        ],
+        null,
+        null,
+        [
+          -14.819322851257573,
+          5.121579745269821,
+          8.755003315333095
+        ]
+      ],
+      "four_fraction": 0.0,
+      "forbidden_contacts": [
+        "collision"
+      ],
+      "hold_s": 0.65
+    },
+    {
+      "yaw_deg": 1.7549914200937662,
+      "offset_mm": 77,
+      "close_deg": 18,
+      "approach_pitch_deg": 21,
+      "lift_pitch_deg": 23,
+      "passed": true,
+      "final_mm": 73.62158843618703,
+      "min_hold_mm": 73.62158843618703,
+      "max_loop_mm": 0.04428985713569347,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        0.41335807171151373,
+        0.37821308094981343
+      ],
+      "finger_mean_N": [
+        0.4133580717115136,
+        0.0,
+        0.0,
+        0.37821308094981315
+      ],
+      "finger_fraction": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "contact_centers_object_mm": [
+        [
+          14.736386666515786,
+          -3.508168106529416,
+          8.25683820955519
+        ],
+        null,
+        null,
+        [
+          -14.817781905846799,
+          5.459296646426933,
+          11.747623469634146
+        ]
+      ],
+      "four_fraction": 0.0,
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "yaw_deg": 1.7549914200937662,
+      "offset_mm": 83,
+      "close_deg": 18,
+      "approach_pitch_deg": 19,
+      "lift_pitch_deg": 21,
+      "passed": false,
+      "final_mm": 4.328190208308363e-08,
+      "min_hold_mm": -2.4233710711937624,
+      "max_loop_mm": 0.04590027357139162,
+      "dual_fraction": 0.007692307692307693,
+      "mean_normal_N": [
+        0.0038283569916118722,
+        0.0022007522462580507
+      ],
+      "finger_mean_N": [
+        0.003828356991611873,
+        0.0,
+        0.0,
+        0.002200752246258051
+      ],
+      "finger_fraction": [
+        0.021538461538461538,
+        0.0,
+        0.0,
+        0.007692307692307693
+      ],
+      "contact_centers_object_mm": [
+        [
+          14.823639689631069,
+          -3.765013310487553,
+          13.196753358661132
+        ],
+        null,
+        null,
+        [
+          -14.997674047735444,
+          4.574030697984192,
+          14.99897223480354
+        ]
+      ],
+      "four_fraction": 0.0,
+      "forbidden_contacts": [
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    {
+      "yaw_deg": 1.7549914200937662,
+      "offset_mm": 70,
+      "close_deg": 16,
+      "approach_pitch_deg": 21,
+      "lift_pitch_deg": 23,
+      "passed": false,
+      "final_mm": 7.606035415483759e-08,
+      "min_hold_mm": 7.606034694489314e-08,
+      "max_loop_mm": 0.18197473701485092,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "finger_mean_N": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finger_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "contact_centers_object_mm": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "four_fraction": 0.0,
+      "forbidden_contacts": [
+        "collision",
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    {
+      "yaw_deg": 1.7549914200937662,
+      "offset_mm": 73,
+      "close_deg": 20,
+      "approach_pitch_deg": 21,
+      "lift_pitch_deg": 23,
+      "passed": true,
+      "final_mm": 73.77753709179488,
+      "min_hold_mm": 73.77753709179488,
+      "max_loop_mm": 0.09011600482066529,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        1.0183359238962086,
+        0.9778736387637081
+      ],
+      "finger_mean_N": [
+        1.0183359238962075,
+        0.0,
+        0.0,
+        0.9778736387637069
+      ],
+      "finger_fraction": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "contact_centers_object_mm": [
+        [
+          14.559231850192004,
+          -2.815590396233302,
+          4.575673771041558
+        ],
+        null,
+        null,
+        [
+          -14.580872945721884,
+          4.743700406184506,
+          8.26066668366211
+        ]
+      ],
+      "four_fraction": 0.0,
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "yaw_deg": -88.24500857990624,
+      "offset_mm": 70,
+      "close_deg": 18,
+      "reject": "ik"
+    },
+    {
+      "yaw_deg": -88.24500857990624,
+      "offset_mm": 77,
+      "close_deg": 18,
+      "reject": "ik"
+    },
+    {
+      "yaw_deg": -88.24500857990624,
+      "offset_mm": 83,
+      "close_deg": 18,
+      "reject": "ik"
+    },
+    {
+      "yaw_deg": -88.24500857990624,
+      "offset_mm": 70,
+      "close_deg": 16,
+      "reject": "ik"
+    },
+    {
+      "yaw_deg": -88.24500857990624,
+      "offset_mm": 73,
+      "close_deg": 20,
+      "reject": "ik"
+    },
+    {
+      "yaw_deg": 91.75499142009376,
+      "offset_mm": 70,
+      "close_deg": 18,
+      "reject": "ik"
+    },
+    {
+      "yaw_deg": 91.75499142009376,
+      "offset_mm": 77,
+      "close_deg": 18,
+      "reject": "ik"
+    },
+    {
+      "yaw_deg": 91.75499142009376,
+      "offset_mm": 83,
+      "close_deg": 18,
+      "reject": "ik"
+    },
+    {
+      "yaw_deg": 91.75499142009376,
+      "offset_mm": 70,
+      "close_deg": 16,
+      "reject": "ik"
+    },
+    {
+      "yaw_deg": 91.75499142009376,
+      "offset_mm": 73,
+      "close_deg": 20,
+      "reject": "ik"
+    }
+  ],
+  "selected": 1,
+  "perturbations": [
+    {
+      "delta_mm": [
+        -3,
+        0
+      ],
+      "passed": true,
+      "final_mm": 73.66767187231046,
+      "min_hold_mm": 73.66767187231046,
+      "max_loop_mm": 0.04538462365767372,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        0.3742020171551517,
+        0.3236125075659666
+      ],
+      "finger_mean_N": [
+        0.3742020171551513,
+        0.0,
+        0.0,
+        0.32361250756596666
+      ],
+      "finger_fraction": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "contact_centers_object_mm": [
+        [
+          14.750829957678915,
+          -3.7023811546692067,
+          8.48321600769523
+        ],
+        null,
+        null,
+        [
+          -14.784338676452187,
+          4.758544345875667,
+          10.632837877401442
+        ]
+      ],
+      "four_fraction": 0.0,
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "delta_mm": [
+        3,
+        0
+      ],
+      "passed": true,
+      "final_mm": 72.29153080720715,
+      "min_hold_mm": 72.29153080720715,
+      "max_loop_mm": 0.05290982887784372,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        0.44606920311024517,
+        0.45315819989362827
+      ],
+      "finger_mean_N": [
+        0.44606920311024495,
+        0.0,
+        0.0,
+        0.4531581998936283
+      ],
+      "finger_fraction": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "contact_centers_object_mm": [
+        [
+          14.724927328616904,
+          -3.4396747367130383,
+          8.528008065492317
+        ],
+        null,
+        null,
+        [
+          -14.819918864571784,
+          5.447643647716325,
+          14.096892413825495
+        ]
+      ],
+      "four_fraction": 0.0,
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "delta_mm": [
+        0,
+        3
+      ],
+      "passed": true,
+      "final_mm": 73.14313531471406,
+      "min_hold_mm": 73.14313531471406,
+      "max_loop_mm": 0.04435279395756355,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        0.4110983444382537,
+        0.35758467673569594
+      ],
+      "finger_mean_N": [
+        0.4110983444382537,
+        0.0,
+        0.0,
+        0.3575846767356955
+      ],
+      "finger_fraction": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "contact_centers_object_mm": [
+        [
+          14.737215730424419,
+          -6.726992630707741,
+          8.208481596587722
+        ],
+        null,
+        null,
+        [
+          -14.756949150555187,
+          2.3219954414602406,
+          11.454512788729575
+        ]
+      ],
+      "four_fraction": 0.0,
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "delta_mm": [
+        0,
+        -3
+      ],
+      "passed": true,
+      "final_mm": 71.94623100202786,
+      "min_hold_mm": 71.94623100202786,
+      "max_loop_mm": 0.04428352836359363,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        0.3899518706146695,
+        0.3643354947811683
+      ],
+      "finger_mean_N": [
+        0.38995187061467024,
+        0.0,
+        0.0,
+        0.3643354947811682
+      ],
+      "finger_fraction": [
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "contact_centers_object_mm": [
+        [
+          14.764160879895583,
+          -0.050313765015310936,
+          8.78090754519563
+        ],
+        null,
+        null,
+        [
+          -14.83852481845007,
+          8.516968181041655,
+          11.858508798285934
+        ]
+      ],
+      "four_fraction": 0.0,
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    }
+  ]
+}

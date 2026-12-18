@@ -73,9 +73,9 @@ def project(p, K, shape):
     return idx, x[idx], y[idx]
 
 
-def fit(f, table=-0.015):
+def fit(f, table=-0.015, *, cloud_fn=cloud, prior=None):
     z, K, q = f["z"], f["K"], f["q"]
-    model, ids, links, norms = cloud(q, f.get("hand"))
+    model, ids, links, norms = cloud_fn(q, f.get("hand"))
     p = xyz(z, K)
     valid = p[(z > 0.15) & (z < 2)]
     R, d = plane(valid)
@@ -124,6 +124,8 @@ def fit(f, table=-0.015):
         return np.mean(support[:3]), support
 
     fits = []
+    if prior is not None:
+        fits.append((metric(prior)[0], prior.copy()))
     for seed in candidates[:10]:
         T = refine(seed)
         fits.append((metric(T)[0], T))

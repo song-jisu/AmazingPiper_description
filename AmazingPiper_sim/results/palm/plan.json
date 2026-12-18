@@ -1,0 +1,29 @@
+{
+  "start_deg": [
+    -10.54,
+    15.598999999999998,
+    -14.707000000000003,
+    49.201,
+    23.894,
+    -85.461
+  ],
+  "j6_goal_deg": 96.73900000000002,
+  "delta_deg": 182.20000000000002,
+  "view_before_deg": 174.4911699938015,
+  "view_after_deg": 5.0472882408573305,
+  "cases": {
+    "raw": {
+      "table_mm": 151.5815603170439,
+      "arm_sample_distance_mm": 62.514111705969796
+    },
+    "example": {
+      "table_mm": 150.60020575256084,
+      "arm_sample_distance_mm": 62.514111705969796
+    },
+    "zero": {
+      "table_mm": 155.57688166664224,
+      "arm_sample_distance_mm": 62.514111705969796
+    }
+  },
+  "motion_allowed": false
+}

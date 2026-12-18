@@ -49,6 +49,10 @@ def fk(q, hand=None):
     arm = dict(zip(arm_names, q, strict=True))
     check(arm, 0.01)
     values.update(arm)
+    return visual_tree(values)
+
+
+def visual_tree(values):
     tree = {"base_link": pose()}
     todo = dict(js)
     while todo:
@@ -70,7 +74,10 @@ def fk(q, hand=None):
 
 
 def cloud(q, hand=None):
-    tree = fk(q, hand)
+    return visual_cloud(fk(q, hand))
+
+
+def visual_cloud(tree):
     points = []
     ids = []
     norms = []
