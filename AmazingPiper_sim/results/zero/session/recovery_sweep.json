@@ -1,0 +1,58 @@
+{
+  "motion_allowed": false,
+  "table_z_m": -0.015,
+  "assumptions": "Sampled visual geometry, rigid fingers. No enabling transient, cables, obstacles or self-collision modeled.",
+  "scenarios": {
+    "zero": {
+      "simultaneous": {
+        "start_mm": 47.082192078864644,
+        "minimum_mm": 47.082192078864644,
+        "end_mm": 50.376170309280084
+      },
+      "J2_first": {
+        "start_mm": 47.082192078864644,
+        "minimum_mm": 39.02263701759277,
+        "end_mm": 50.376170309280084
+      },
+      "J3_first": {
+        "start_mm": 47.082192078864644,
+        "minimum_mm": 47.082192078864644,
+        "end_mm": 50.376170309280084
+      }
+    },
+    "uncorrected": {
+      "simultaneous": {
+        "start_mm": 44.23833400612652,
+        "minimum_mm": 44.23833400612652,
+        "end_mm": 47.9757590977118
+      },
+      "J2_first": {
+        "start_mm": 44.23833400612652,
+        "minimum_mm": 37.299973173240645,
+        "end_mm": 47.9757590977118
+      },
+      "J3_first": {
+        "start_mm": 44.23833400612652,
+        "minimum_mm": 44.23833400612652,
+        "end_mm": 47.9757590977118
+      }
+    },
+    "example_offsets": {
+      "simultaneous": {
+        "start_mm": 43.854667713837486,
+        "minimum_mm": 43.854667713837486,
+        "end_mm": 47.607989950166946
+      },
+      "J2_first": {
+        "start_mm": 43.854667713837486,
+        "minimum_mm": 36.95662380648641,
+        "end_mm": 47.607989950166946
+      },
+      "J3_first": {
+        "start_mm": 43.854667713837486,
+        "minimum_mm": 43.854667713837486,
+        "end_mm": 47.607989950166946
+      }
+    }
+  }
+}

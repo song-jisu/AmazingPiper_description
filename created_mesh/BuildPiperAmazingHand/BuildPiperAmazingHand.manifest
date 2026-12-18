@@ -1,0 +1,8 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "",
+  "description": {"": "Build a smooth, serviceable Piper to Amazing Hand adapter from the supplied STEP and measured STL interface."},
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

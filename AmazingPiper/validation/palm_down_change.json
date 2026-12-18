@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "only_changed_joint": "amazing_hand_mount",
+  "wrist_rotation_change_deg": -120,
+  "hand_yaw_deg": -30,
+  "piper_and_adapter_joints_unchanged": true,
+  "all_meshes_and_adapter_step_unchanged": true,
+  "urdf_comparisons": [
+    {
+      "file": "AmazingPiper.urdf",
+      "changed_joints": [
+        "amazing_hand_mount"
+      ]
+    },
+    {
+      "file": "AmazingPiper.portable.urdf",
+      "changed_joints": [
+        "amazing_hand_mount"
+      ]
+    },
+    {
+      "file": "AmazingPiper_control.urdf",
+      "changed_joints": [
+        "amazing_hand_mount"
+      ]
+    }
+  ],
+  "reference_archive_sha256": "4463c6a1ead98fc6f0993e173d950b47a592164ffa69dd8e4b13ec7f50478502"
+}

@@ -1,0 +1,15 @@
+{
+  "center_m": [
+    0.2914511415853564,
+    0.05741127273319903,
+    -0.0019842224176284777
+  ],
+  "side_mm": 26.031555164743043,
+  "yaw_mod90_deg": 13.77914097090003,
+  "silhouette_iou": 0.6311864406779661,
+  "median_depth_error_mm": 5.744750337862092,
+  "depth_inliers_5mm": 0.40021810250817885,
+  "valid_pixels": 917,
+  "motion_allowed": false,
+  "accepted": false
+}

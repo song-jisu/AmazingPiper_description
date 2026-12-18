@@ -1,0 +1,121 @@
+{
+  "hand_holes": [
+    {
+      "x": -16.08693330549,
+      "y": -13.49853980341,
+      "angle_deg": -140.00000000000034,
+      "frame_collision_mm3": {
+        "shaft_d4_z6p1_to43": 0.0,
+        "holder_d8_z6p1_to40": 6.987743054185426,
+        "head_clearance_d5p5_z43_to46": 0.0
+      }
+    },
+    {
+      "x": -16.08693330549,
+      "y": 13.498539803417,
+      "angle_deg": 139.99999999998573,
+      "frame_collision_mm3": {
+        "shaft_d4_z6p1_to43": 0.0,
+        "holder_d8_z6p1_to40": 6.987743054185427,
+        "head_clearance_d5p5_z43_to46": 0.0
+      }
+    },
+    {
+      "x": -10.49999999999,
+      "y": -18.18653347947,
+      "angle_deg": -119.99999999998076,
+      "frame_collision_mm3": {
+        "shaft_d4_z6p1_to43": 0.0,
+        "holder_d8_z6p1_to40": 0.0,
+        "head_clearance_d5p5_z43_to46": 0.0
+      }
+    },
+    {
+      "x": -10.49999999999,
+      "y": 18.186533479548,
+      "angle_deg": 119.99999999987435,
+      "frame_collision_mm3": {
+        "shaft_d4_z6p1_to43": 0.0,
+        "holder_d8_z6p1_to40": 0.0,
+        "head_clearance_d5p5_z43_to46": 0.0
+      }
+    },
+    {
+      "x": -3.646611731003,
+      "y": -20.68096281333,
+      "angle_deg": -99.99999999995829,
+      "frame_collision_mm3": {
+        "shaft_d4_z6p1_to43": 0.0,
+        "holder_d8_z6p1_to40": 0.0,
+        "head_clearance_d5p5_z43_to46": 0.0
+      }
+    },
+    {
+      "x": -3.646611731003,
+      "y": 20.680962813128,
+      "angle_deg": 100.000000000054,
+      "frame_collision_mm3": {
+        "shaft_d4_z6p1_to43": 0.0,
+        "holder_d8_z6p1_to40": 0.0,
+        "head_clearance_d5p5_z43_to46": 0.0
+      }
+    },
+    {
+      "x": 19.733545036507,
+      "y": -7.18242300984,
+      "angle_deg": -19.999999999999726,
+      "frame_collision_mm3": {
+        "shaft_d4_z6p1_to43": 18.330127590335795,
+        "holder_d8_z6p1_to40": 62.97582985721026,
+        "head_clearance_d5p5_z43_to46": 0.0
+      }
+    },
+    {
+      "x": 19.733545036507,
+      "y": 7.182423009838,
+      "angle_deg": 19.999999999994596,
+      "frame_collision_mm3": {
+        "shaft_d4_z6p1_to43": 18.33012759033888,
+        "holder_d8_z6p1_to40": 62.97582985721024,
+        "head_clearance_d5p5_z43_to46": 0.0
+      }
+    },
+    {
+      "x": 21.000000000003,
+      "y": -6.608099484273e-13,
+      "angle_deg": -1.8029343383398322e-12,
+      "frame_collision_mm3": {
+        "shaft_d4_z6p1_to43": 30.59839696798293,
+        "holder_d8_z6p1_to40": 95.51343870527033,
+        "head_clearance_d5p5_z43_to46": 0.0
+      }
+    }
+  ],
+  "piper_axial_holes": [
+    {
+      "x": -18.031222920256962,
+      "y": -18.031222920256962,
+      "clear_diameter_test_mm": 2.8,
+      "collision_mm3": 0.0
+    },
+    {
+      "x": -18.031222920256962,
+      "y": 18.031222920256962,
+      "clear_diameter_test_mm": 2.8,
+      "collision_mm3": 0.0
+    },
+    {
+      "x": 18.031222920256962,
+      "y": -18.031222920256962,
+      "clear_diameter_test_mm": 2.8,
+      "collision_mm3": 0.0
+    },
+    {
+      "x": 18.031222920256962,
+      "y": 18.031222920256962,
+      "clear_diameter_test_mm": 2.8,
+      "collision_mm3": 0.0
+    }
+  ],
+  "assembly_assumption": "Piper flange and board removed; access from open bottom. Only adapter geometry checked; real hand screw type/geometry not provided."
+}

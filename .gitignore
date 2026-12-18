@@ -1,0 +1,9 @@
+build/
+build_local/
+install/
+install_local/
+log/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

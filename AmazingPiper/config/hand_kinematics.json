@@ -1,0 +1,1727 @@
+{
+  "bodies": [
+    {
+      "name": "r_wrist_interface",
+      "link": "ah_r_wrist_interface",
+      "parent": -1,
+      "pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "joint_type": "fixed",
+      "joint_names": [],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "joint_pos": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "custom_servo_horn",
+      "link": "ah_custom_servo_horn",
+      "parent": 0,
+      "pos": [
+        -0.00755,
+        0.03055,
+        0.0698
+      ],
+      "quat": [
+        0.5,
+        0.5,
+        -0.5,
+        -0.5
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_finger1_motor1"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ball_link",
+      "link": "ah_ball_link",
+      "parent": 1,
+      "pos": [
+        -0.005,
+        1.94289e-16,
+        -0.0069
+      ],
+      "quat": [
+        0.00510149,
+        -0.888984,
+        0.0544589,
+        0.454661
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball1_rz",
+        "ah_passive_ball1_ry",
+        "ah_passive_ball1_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rotule_ball",
+      "link": "ah_rotule_ball",
+      "parent": 2,
+      "pos": [
+        -1.04083e-17,
+        -0.033,
+        0.0
+      ],
+      "quat": [
+        0.707107,
+        -1.63345e-17,
+        -0.707107,
+        2.5537e-16
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball2_rz",
+        "ah_passive_ball2_ry",
+        "ah_passive_ball2_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default",
+      "link": "ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default",
+      "parent": 3,
+      "pos": [
+        -0.0116897,
+        -0.000368272,
+        -0.00081146
+      ],
+      "quat": [
+        0.778258,
+        -0.271383,
+        0.369077,
+        -0.429475
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive2__1"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999",
+      "link": "ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999",
+      "parent": 3,
+      "pos": [
+        0.00373407,
+        -0.0482013,
+        -0.00704062
+      ],
+      "quat": [
+        0.271383,
+        0.778258,
+        -0.429475,
+        -0.369077
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive4__1"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b",
+      "link": "ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b",
+      "parent": 5,
+      "pos": [
+        -0.000346366,
+        -0.00598999,
+        0.00655
+      ],
+      "quat": [
+        1.92225e-14,
+        -0.999998,
+        -0.00198164,
+        -2.35427e-14
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive_5__1"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rotule_ball_2",
+      "link": "ah_rotule_ball_2",
+      "parent": 0,
+      "pos": [
+        -0.00755,
+        0.01845,
+        0.0698
+      ],
+      "quat": [
+        0.5,
+        -0.5,
+        -0.5,
+        0.5
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_finger1_motor2"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "m2_rod_l18",
+      "link": "ah_m2_rod_l18",
+      "parent": 7,
+      "pos": [
+        -0.005,
+        0.0,
+        -0.0069
+      ],
+      "quat": [
+        0.413519,
+        -0.0282313,
+        0.909382,
+        0.0350781
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball3_rz",
+        "ah_passive_ball3_ry",
+        "ah_passive_ball3_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "custom_servo_horn_2",
+      "link": "ah_custom_servo_horn_2",
+      "parent": 0,
+      "pos": [
+        -0.00755,
+        0.00110358,
+        0.0645642
+      ],
+      "quat": [
+        0.473147,
+        0.525483,
+        -0.473147,
+        -0.525483
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_finger2_motor1"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ball_link_2",
+      "link": "ah_ball_link_2",
+      "parent": 9,
+      "pos": [
+        -0.005,
+        0.0,
+        -0.0069
+      ],
+      "quat": [
+        0.0508317,
+        0.00114172,
+        0.0201974,
+        0.998502
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball4_rz",
+        "ah_passive_ball4_ry",
+        "ah_passive_ball4_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rotule_ball_3",
+      "link": "ah_rotule_ball_3",
+      "parent": 10,
+      "pos": [
+        0.0,
+        -0.033,
+        0.0
+      ],
+      "quat": [
+        0.707107,
+        -4.06536e-17,
+        -0.707107,
+        -1.91316e-16
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball5_rz",
+        "ah_passive_ball5_ry",
+        "ah_passive_ball5_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2",
+      "link": "ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2",
+      "parent": 11,
+      "pos": [
+        0.00620709,
+        -0.000368272,
+        0.00993876
+      ],
+      "quat": [
+        0.024794,
+        -0.505888,
+        0.860981,
+        0.0466374
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive2__2"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2",
+      "link": "ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2",
+      "parent": 11,
+      "pos": [
+        -0.00789165,
+        -0.0482013,
+        0.00111154
+      ],
+      "quat": [
+        0.505888,
+        0.024794,
+        0.0466374,
+        -0.860981
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive4__2"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2",
+      "link": "ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2",
+      "parent": 13,
+      "pos": [
+        -0.000346366,
+        -0.00598999,
+        0.00655
+      ],
+      "quat": [
+        1.06337e-15,
+        0.999998,
+        0.00198164,
+        -5.41416e-15
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive_5__2"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rotule_ball_4",
+      "link": "ah_rotule_ball_4",
+      "parent": 0,
+      "pos": [
+        -0.00755,
+        -0.0109301,
+        0.0632994
+      ],
+      "quat": [
+        0.525483,
+        -0.473147,
+        -0.525483,
+        0.473147
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_finger2_motor2"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ball_link_3",
+      "link": "ah_ball_link_3",
+      "parent": 15,
+      "pos": [
+        -0.005,
+        0.0,
+        -0.0069
+      ],
+      "quat": [
+        0.998986,
+        0.0202294,
+        0.000405327,
+        0.0402274
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball6_rz",
+        "ah_passive_ball6_ry",
+        "ah_passive_ball6_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "custom_servo_horn_3",
+      "link": "ah_custom_servo_horn_3",
+      "parent": 0,
+      "pos": [
+        -0.00755,
+        -0.0270535,
+        0.0550493
+      ],
+      "quat": [
+        0.437766,
+        0.555303,
+        -0.437766,
+        -0.555303
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_finger3_motor1"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ball_link_4",
+      "link": "ah_ball_link_4",
+      "parent": 17,
+      "pos": [
+        -0.005,
+        5.06539e-16,
+        -0.0069
+      ],
+      "quat": [
+        0.00409098,
+        0.952572,
+        -0.0545442,
+        -0.299358
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball7_rz",
+        "ah_passive_ball7_ry",
+        "ah_passive_ball7_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rotule_ball_5",
+      "link": "ah_rotule_ball_5",
+      "parent": 18,
+      "pos": [
+        -2.84603e-18,
+        -0.033,
+        4.98733e-17
+      ],
+      "quat": [
+        0.707107,
+        -2.43777e-15,
+        -0.707107,
+        -1.30283e-15
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball8_rz",
+        "ah_passive_ball8_ry",
+        "ah_passive_ball8_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3",
+      "link": "ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3",
+      "parent": 19,
+      "pos": [
+        -0.010766,
+        -0.000368272,
+        -0.00462606
+      ],
+      "quat": [
+        0.829077,
+        -0.195625,
+        0.233527,
+        -0.468858
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive2__3"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3",
+      "link": "ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3",
+      "parent": 19,
+      "pos": [
+        0.00584954,
+        -0.0482013,
+        -0.00541263
+      ],
+      "quat": [
+        0.195625,
+        0.829077,
+        -0.468858,
+        -0.233527
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive4__3"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3",
+      "link": "ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3",
+      "parent": 21,
+      "pos": [
+        -0.000346366,
+        -0.00598999,
+        0.00655
+      ],
+      "quat": [
+        3.81429e-17,
+        0.999998,
+        0.00198164,
+        -1.2839e-17
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive_5__3"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rotule_ball_6",
+      "link": "ah_rotule_ball_6",
+      "parent": 0,
+      "pos": [
+        -0.00755,
+        -0.0388192,
+        0.0522246
+      ],
+      "quat": [
+        0.555303,
+        -0.437766,
+        -0.555303,
+        0.437766
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_finger3_motor2"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ball_link_5",
+      "link": "ah_ball_link_5",
+      "parent": 23,
+      "pos": [
+        -0.005,
+        -6.03684e-16,
+        -0.0069
+      ],
+      "quat": [
+        0.916843,
+        0.00260985,
+        0.3967,
+        0.0449518
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball9_rz",
+        "ah_passive_ball9_ry",
+        "ah_passive_ball9_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "custom_servo_horn_4",
+      "link": "ah_custom_servo_horn_4",
+      "parent": 0,
+      "pos": [
+        -0.000298971,
+        0.00773341,
+        0.03365
+      ],
+      "quat": [
+        1.09642e-15,
+        0.573573,
+        0.819154,
+        2.26766e-16
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_finger4_motor1"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ball_link_6",
+      "link": "ah_ball_link_6",
+      "parent": 25,
+      "pos": [
+        -0.005,
+        2.72785e-16,
+        -0.0069
+      ],
+      "quat": [
+        0.0229055,
+        0.997115,
+        -0.0496666,
+        0.0526352
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball10_rz",
+        "ah_passive_ball10_ry",
+        "ah_passive_ball10_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rotule_ball_7",
+      "link": "ah_rotule_ball_7",
+      "parent": 26,
+      "pos": [
+        -3.46945e-18,
+        -0.033,
+        1.38778e-17
+      ],
+      "quat": [
+        0.707107,
+        -3.92857e-17,
+        -0.707107,
+        1.93508e-16
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball11_rz",
+        "ah_passive_ball11_ry",
+        "ah_passive_ball11_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4",
+      "link": "ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4",
+      "parent": 27,
+      "pos": [
+        -0.00510212,
+        -0.000368231,
+        -0.0105487
+      ],
+      "quat": [
+        0.858395,
+        -0.0193237,
+        -0.0711263,
+        -0.507666
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive2__4"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4",
+      "link": "ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4",
+      "parent": 27,
+      "pos": [
+        0.00796529,
+        -0.0482013,
+        -0.000256421
+      ],
+      "quat": [
+        0.0193237,
+        0.858395,
+        -0.507666,
+        0.0711263
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive4__4"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4",
+      "link": "ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4",
+      "parent": 29,
+      "pos": [
+        -0.00034635,
+        -0.00599,
+        0.00655
+      ],
+      "quat": [
+        1.30622e-14,
+        0.999998,
+        0.00198154,
+        -2.18286e-14
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_passive_5__4"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rotule_ball_8",
+      "link": "ah_rotule_ball_8",
+      "parent": 0,
+      "pos": [
+        -0.00443741,
+        0.0191037,
+        0.03365
+      ],
+      "quat": [
+        1.42065e-15,
+        -0.819152,
+        0.573576,
+        6.98838e-17
+      ],
+      "joint_type": "hinge",
+      "joint_names": [
+        "ah_finger4_motor2"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "ball_link_7",
+      "link": "ah_ball_link_7",
+      "parent": 31,
+      "pos": [
+        -0.005,
+        1.56125e-17,
+        -0.0069
+      ],
+      "quat": [
+        0.000140654,
+        -0.0402164,
+        0.998986,
+        0.0202514
+      ],
+      "joint_type": "ball",
+      "joint_names": [
+        "ah_passive_ball12_rz",
+        "ah_passive_ball12_ry",
+        "ah_passive_ball12_rx"
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "joint_pos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "sites": {
+    "closing_1 (1)_2": {
+      "body": 0,
+      "pos": [
+        -0.015,
+        0.0245,
+        0.1022
+      ]
+    },
+    "closing_1 (1)_2_z": {
+      "body": 0,
+      "pos": [
+        -0.115,
+        0.0245,
+        0.1022
+      ]
+    },
+    "closing_1 (2)_2": {
+      "body": 0,
+      "pos": [
+        -0.015,
+        -0.0083,
+        0.0961543
+      ]
+    },
+    "closing_1 (2)_2_z": {
+      "body": 0,
+      "pos": [
+        -0.115,
+        -0.0083,
+        0.0961543
+      ]
+    },
+    "closing_1 (3)_2": {
+      "body": 0,
+      "pos": [
+        -0.015,
+        -0.0405,
+        0.0851417
+      ]
+    },
+    "closing_1 (3)_2_z": {
+      "body": 0,
+      "pos": [
+        -0.115,
+        -0.0405,
+        0.0851417
+      ]
+    },
+    "closing_1 (4)_2": {
+      "body": 0,
+      "pos": [
+        0.0280778,
+        0.0245,
+        0.0262
+      ]
+    },
+    "closing_1 (4)_2_z": {
+      "body": 0,
+      "pos": [
+        0.0280778,
+        0.0245,
+        -0.0738
+      ]
+    },
+    "closing_ball1_2": {
+      "body": 3,
+      "pos": [
+        -0.013002,
+        -0.00169684,
+        -0.0093423
+      ]
+    },
+    "closing_1 (1)_1": {
+      "body": 4,
+      "pos": [
+        -0.00495568,
+        -0.00810501,
+        0.00225
+      ]
+    },
+    "closing_1 (1)_1_z": {
+      "body": 4,
+      "pos": [
+        -0.0571208,
+        -0.0934209,
+        0.00225
+      ]
+    },
+    "closing_3 (1)_2": {
+      "body": 4,
+      "pos": [
+        -0.0031299,
+        -0.00511895,
+        -0.00275
+      ]
+    },
+    "closing_3 (1)_2_z": {
+      "body": 4,
+      "pos": [
+        -0.0031299,
+        -0.00511895,
+        0.09725
+      ]
+    },
+    "tip1": {
+      "body": 5,
+      "pos": [
+        0.0272563,
+        -0.0277177,
+        0.00225
+      ]
+    },
+    "closing_3 (1)_1": {
+      "body": 6,
+      "pos": [
+        -0.052,
+        1.38778e-17,
+        0.0
+      ]
+    },
+    "closing_3 (1)_1_z": {
+      "body": 6,
+      "pos": [
+        -0.052,
+        2.77556e-17,
+        0.1
+      ]
+    },
+    "closing_ball1_1": {
+      "body": 8,
+      "pos": [
+        1.12757e-17,
+        -0.033,
+        -3.90313e-18
+      ]
+    },
+    "closing_ball2_2": {
+      "body": 11,
+      "pos": [
+        7.23262e-05,
+        -0.00169684,
+        0.0160102
+      ]
+    },
+    "closing_1 (2)_1": {
+      "body": 12,
+      "pos": [
+        -0.00495568,
+        -0.00810501,
+        0.00225
+      ]
+    },
+    "closing_1 (2)_1_z": {
+      "body": 12,
+      "pos": [
+        -0.0571208,
+        -0.0934209,
+        0.00225
+      ]
+    },
+    "closing_3 (2)_2": {
+      "body": 12,
+      "pos": [
+        -0.0031299,
+        -0.00511895,
+        -0.00275
+      ]
+    },
+    "closing_3 (2)_2_z": {
+      "body": 12,
+      "pos": [
+        -0.0031299,
+        -0.00511895,
+        0.09725
+      ]
+    },
+    "tip2": {
+      "body": 13,
+      "pos": [
+        0.0272563,
+        -0.0277177,
+        0.00225
+      ]
+    },
+    "closing_3 (2)_1": {
+      "body": 14,
+      "pos": [
+        -0.052,
+        2.08167e-17,
+        -2.60209e-18
+      ]
+    },
+    "closing_3 (2)_1_z": {
+      "body": 14,
+      "pos": [
+        -0.052,
+        2.77556e-17,
+        0.1
+      ]
+    },
+    "closing_ball2_1": {
+      "body": 16,
+      "pos": [
+        0.0,
+        -0.033,
+        -4.33681e-19
+      ]
+    },
+    "closing_ball3_2": {
+      "body": 19,
+      "pos": [
+        -0.00918769,
+        -0.00169684,
+        -0.0131117
+      ]
+    },
+    "closing_1 (3)_1": {
+      "body": 20,
+      "pos": [
+        -0.00495568,
+        -0.00810501,
+        0.00225
+      ]
+    },
+    "closing_1 (3)_1_z": {
+      "body": 20,
+      "pos": [
+        -0.0571208,
+        -0.0934209,
+        0.00225
+      ]
+    },
+    "closing_3 (3)_2": {
+      "body": 20,
+      "pos": [
+        -0.0031299,
+        -0.00511895,
+        -0.00275
+      ]
+    },
+    "closing_3 (3)_2_z": {
+      "body": 20,
+      "pos": [
+        -0.0031299,
+        -0.00511895,
+        0.09725
+      ]
+    },
+    "tip3": {
+      "body": 21,
+      "pos": [
+        0.0272563,
+        -0.0277177,
+        0.00225
+      ]
+    },
+    "closing_3 (3)_1": {
+      "body": 22,
+      "pos": [
+        -0.052,
+        6.93889e-18,
+        -1.73472e-17
+      ]
+    },
+    "closing_3 (3)_1_z": {
+      "body": 22,
+      "pos": [
+        -0.052,
+        6.93889e-18,
+        0.1
+      ]
+    },
+    "closing_ball3_1": {
+      "body": 24,
+      "pos": [
+        -3.46945e-18,
+        -0.033,
+        0.0
+      ]
+    },
+    "closing_ball4_2": {
+      "body": 27,
+      "pos": [
+        0.00165007,
+        -0.0016968,
+        -0.0159251
+      ]
+    },
+    "closing_1 (4)_1": {
+      "body": 28,
+      "pos": [
+        -0.00495566,
+        -0.00810503,
+        0.00225
+      ]
+    },
+    "closing_1 (4)_1_z": {
+      "body": 28,
+      "pos": [
+        -0.0571205,
+        -0.0934211,
+        0.00225
+      ]
+    },
+    "closing_3 (4)_2": {
+      "body": 28,
+      "pos": [
+        -0.00312989,
+        -0.00511896,
+        -0.00275
+      ]
+    },
+    "closing_3 (4)_2_z": {
+      "body": 28,
+      "pos": [
+        -0.00312989,
+        -0.00511896,
+        0.09725
+      ]
+    },
+    "tip4": {
+      "body": 29,
+      "pos": [
+        0.0272563,
+        -0.0277177,
+        0.00225
+      ]
+    },
+    "closing_3 (4)_1": {
+      "body": 30,
+      "pos": [
+        -0.052,
+        6.93889e-18,
+        0.0
+      ]
+    },
+    "closing_3 (4)_1_z": {
+      "body": 30,
+      "pos": [
+        -0.052,
+        7.80626e-18,
+        0.1
+      ]
+    },
+    "closing_ball4_1": {
+      "body": 32,
+      "pos": [
+        -1.04083e-17,
+        -0.033,
+        0.0
+      ]
+    }
+  },
+  "constraints": [
+    [
+      "closing_1 (1)_1",
+      "closing_1 (1)_2"
+    ],
+    [
+      "closing_1 (1)_1_z",
+      "closing_1 (1)_2_z"
+    ],
+    [
+      "closing_3 (1)_1",
+      "closing_3 (1)_2"
+    ],
+    [
+      "closing_3 (1)_1_z",
+      "closing_3 (1)_2_z"
+    ],
+    [
+      "closing_1 (2)_1",
+      "closing_1 (2)_2"
+    ],
+    [
+      "closing_1 (2)_1_z",
+      "closing_1 (2)_2_z"
+    ],
+    [
+      "closing_3 (2)_1",
+      "closing_3 (2)_2"
+    ],
+    [
+      "closing_3 (2)_1_z",
+      "closing_3 (2)_2_z"
+    ],
+    [
+      "closing_1 (3)_1",
+      "closing_1 (3)_2"
+    ],
+    [
+      "closing_1 (3)_1_z",
+      "closing_1 (3)_2_z"
+    ],
+    [
+      "closing_3 (3)_1",
+      "closing_3 (3)_2"
+    ],
+    [
+      "closing_3 (3)_1_z",
+      "closing_3 (3)_2_z"
+    ],
+    [
+      "closing_1 (4)_1",
+      "closing_1 (4)_2"
+    ],
+    [
+      "closing_1 (4)_1_z",
+      "closing_1 (4)_2_z"
+    ],
+    [
+      "closing_3 (4)_1",
+      "closing_3 (4)_2"
+    ],
+    [
+      "closing_3 (4)_1_z",
+      "closing_3 (4)_2_z"
+    ],
+    [
+      "closing_ball1_1",
+      "closing_ball1_2"
+    ],
+    [
+      "closing_ball2_1",
+      "closing_ball2_2"
+    ],
+    [
+      "closing_ball3_1",
+      "closing_ball3_2"
+    ],
+    [
+      "closing_ball4_1",
+      "closing_ball4_2"
+    ]
+  ],
+  "motor_joint_names": [
+    "ah_finger1_motor1",
+    "ah_finger1_motor2",
+    "ah_finger2_motor1",
+    "ah_finger2_motor2",
+    "ah_finger3_motor1",
+    "ah_finger3_motor2",
+    "ah_finger4_motor1",
+    "ah_finger4_motor2"
+  ],
+  "passive_joint_names": [
+    "ah_passive_ball1_rz",
+    "ah_passive_ball1_ry",
+    "ah_passive_ball1_rx",
+    "ah_passive_ball2_rz",
+    "ah_passive_ball2_ry",
+    "ah_passive_ball2_rx",
+    "ah_passive2__1",
+    "ah_passive4__1",
+    "ah_passive_5__1",
+    "ah_passive_ball3_rz",
+    "ah_passive_ball3_ry",
+    "ah_passive_ball3_rx",
+    "ah_passive_ball4_rz",
+    "ah_passive_ball4_ry",
+    "ah_passive_ball4_rx",
+    "ah_passive_ball5_rz",
+    "ah_passive_ball5_ry",
+    "ah_passive_ball5_rx",
+    "ah_passive2__2",
+    "ah_passive4__2",
+    "ah_passive_5__2",
+    "ah_passive_ball6_rz",
+    "ah_passive_ball6_ry",
+    "ah_passive_ball6_rx",
+    "ah_passive_ball7_rz",
+    "ah_passive_ball7_ry",
+    "ah_passive_ball7_rx",
+    "ah_passive_ball8_rz",
+    "ah_passive_ball8_ry",
+    "ah_passive_ball8_rx",
+    "ah_passive2__3",
+    "ah_passive4__3",
+    "ah_passive_5__3",
+    "ah_passive_ball9_rz",
+    "ah_passive_ball9_ry",
+    "ah_passive_ball9_rx",
+    "ah_passive_ball10_rz",
+    "ah_passive_ball10_ry",
+    "ah_passive_ball10_rx",
+    "ah_passive_ball11_rz",
+    "ah_passive_ball11_ry",
+    "ah_passive_ball11_rx",
+    "ah_passive2__4",
+    "ah_passive4__4",
+    "ah_passive_5__4",
+    "ah_passive_ball12_rz",
+    "ah_passive_ball12_ry",
+    "ah_passive_ball12_rx"
+  ],
+  "initial_positions": {
+    "ah_finger1_motor1": 3.03592e-05,
+    "ah_passive_ball1_rz": 3.0364597793732263e-05,
+    "ah_passive_ball1_ry": 2.405467820612365e-06,
+    "ah_passive_ball1_rx": -1.8324374794680445e-06,
+    "ah_passive_ball2_rz": -3.0912594351718115e-05,
+    "ah_passive_ball2_ry": 4.018523430611393e-06,
+    "ah_passive_ball2_rx": 2.8098978885057947e-06,
+    "ah_passive2__1": -3.26821e-05,
+    "ah_passive4__1": -3.01641e-05,
+    "ah_passive_5__1": -3.11779e-05,
+    "ah_finger1_motor2": -2.96368e-05,
+    "ah_passive_ball3_rz": -2.9495199311256604e-05,
+    "ah_passive_ball3_ry": 8.340502809745123e-07,
+    "ah_passive_ball3_rx": 1.6464356997599912e-06,
+    "ah_finger2_motor1": 2.43688e-05,
+    "ah_passive_ball4_rz": 2.4629397847483494e-05,
+    "ah_passive_ball4_ry": 2.312782909421522e-06,
+    "ah_passive_ball4_rx": -1.8603315187742565e-06,
+    "ah_passive_ball5_rz": -3.1918783846750855e-05,
+    "ah_passive_ball5_ry": 5.516693444650867e-06,
+    "ah_passive_ball5_rx": 5.8551519569104605e-06,
+    "ah_passive2__2": -3.37141e-05,
+    "ah_passive4__2": -3.10418e-05,
+    "ah_passive_5__2": -3.21112e-05,
+    "ah_finger2_motor2": -3.49e-05,
+    "ah_passive_ball6_rz": -3.27507991980117e-05,
+    "ah_passive_ball6_ry": 9.416077927634036e-07,
+    "ah_passive_ball6_rx": 1.6972265807957192e-06,
+    "ah_finger3_motor1": 1.70155e-05,
+    "ah_passive_ball7_rz": 1.8779398861654735e-05,
+    "ah_passive_ball7_ry": 1.626201139257047e-06,
+    "ah_passive_ball7_rx": -1.3993267304598593e-06,
+    "ah_passive_ball8_rz": -2.1846790177841928e-05,
+    "ah_passive_ball8_ry": 4.141631806541193e-06,
+    "ah_passive_ball8_rx": 4.742714759310574e-06,
+    "ah_passive2__3": -2.31736e-05,
+    "ah_passive4__3": -2.16057e-05,
+    "ah_passive_5__3": -2.21001e-05,
+    "ah_finger3_motor2": -3.97346e-05,
+    "ah_passive_ball9_rz": -4.04625991451588e-05,
+    "ah_passive_ball9_ry": 1.2507274765869628e-06,
+    "ah_passive_ball9_rx": 1.3581226961575252e-06,
+    "ah_finger4_motor1": -5.16904e-05,
+    "ah_passive_ball10_rz": -5.121640301970315e-05,
+    "ah_passive_ball10_ry": -3.3657538790576255e-06,
+    "ah_passive_ball10_rx": 1.8010221909030998e-06,
+    "ah_passive_ball11_rz": 4.1460397202853385e-05,
+    "ah_passive_ball11_ry": -3.004238520432412e-06,
+    "ah_passive_ball11_rx": 1.8581797215382823e-06,
+    "ah_passive2__4": 4.38761e-05,
+    "ah_passive4__4": 4.0574e-05,
+    "ah_passive_5__4": 4.3816e-05,
+    "ah_finger4_motor2": 5.05136e-05,
+    "ah_passive_ball12_rz": 4.908520120555331e-05,
+    "ah_passive_ball12_ry": -1.5233668376814621e-06,
+    "ah_passive_ball12_rx": -1.5956873873835377e-06
+  },
+  "source_to_urdf_joint_map": {
+    "finger1_motor1": [
+      "ah_finger1_motor1"
+    ],
+    "passive_ball1": [
+      "ah_passive_ball1_rz",
+      "ah_passive_ball1_ry",
+      "ah_passive_ball1_rx"
+    ],
+    "passive_ball2": [
+      "ah_passive_ball2_rz",
+      "ah_passive_ball2_ry",
+      "ah_passive_ball2_rx"
+    ],
+    "passive2 (1)": [
+      "ah_passive2__1"
+    ],
+    "passive4 (1)": [
+      "ah_passive4__1"
+    ],
+    "passive_5 (1)": [
+      "ah_passive_5__1"
+    ],
+    "finger1_motor2": [
+      "ah_finger1_motor2"
+    ],
+    "passive_ball3": [
+      "ah_passive_ball3_rz",
+      "ah_passive_ball3_ry",
+      "ah_passive_ball3_rx"
+    ],
+    "finger2_motor1": [
+      "ah_finger2_motor1"
+    ],
+    "passive_ball4": [
+      "ah_passive_ball4_rz",
+      "ah_passive_ball4_ry",
+      "ah_passive_ball4_rx"
+    ],
+    "passive_ball5": [
+      "ah_passive_ball5_rz",
+      "ah_passive_ball5_ry",
+      "ah_passive_ball5_rx"
+    ],
+    "passive2 (2)": [
+      "ah_passive2__2"
+    ],
+    "passive4 (2)": [
+      "ah_passive4__2"
+    ],
+    "passive_5 (2)": [
+      "ah_passive_5__2"
+    ],
+    "finger2_motor2": [
+      "ah_finger2_motor2"
+    ],
+    "passive_ball6": [
+      "ah_passive_ball6_rz",
+      "ah_passive_ball6_ry",
+      "ah_passive_ball6_rx"
+    ],
+    "finger3_motor1": [
+      "ah_finger3_motor1"
+    ],
+    "passive_ball7": [
+      "ah_passive_ball7_rz",
+      "ah_passive_ball7_ry",
+      "ah_passive_ball7_rx"
+    ],
+    "passive_ball8": [
+      "ah_passive_ball8_rz",
+      "ah_passive_ball8_ry",
+      "ah_passive_ball8_rx"
+    ],
+    "passive2 (3)": [
+      "ah_passive2__3"
+    ],
+    "passive4 (3)": [
+      "ah_passive4__3"
+    ],
+    "passive_5 (3)": [
+      "ah_passive_5__3"
+    ],
+    "finger3_motor2": [
+      "ah_finger3_motor2"
+    ],
+    "passive_ball9": [
+      "ah_passive_ball9_rz",
+      "ah_passive_ball9_ry",
+      "ah_passive_ball9_rx"
+    ],
+    "finger4_motor1": [
+      "ah_finger4_motor1"
+    ],
+    "passive_ball10": [
+      "ah_passive_ball10_rz",
+      "ah_passive_ball10_ry",
+      "ah_passive_ball10_rx"
+    ],
+    "passive_ball11": [
+      "ah_passive_ball11_rz",
+      "ah_passive_ball11_ry",
+      "ah_passive_ball11_rx"
+    ],
+    "passive2 (4)": [
+      "ah_passive2__4"
+    ],
+    "passive4 (4)": [
+      "ah_passive4__4"
+    ],
+    "passive_5 (4)": [
+      "ah_passive_5__4"
+    ],
+    "finger4_motor2": [
+      "ah_finger4_motor2"
+    ],
+    "passive_ball12": [
+      "ah_passive_ball12_rz",
+      "ah_passive_ball12_ry",
+      "ah_passive_ball12_rx"
+    ]
+  },
+  "body_to_link": {
+    "r_wrist_interface": "ah_r_wrist_interface",
+    "custom_servo_horn": "ah_custom_servo_horn",
+    "ball_link": "ah_ball_link",
+    "rotule_ball": "ah_rotule_ball",
+    "std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default": "ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default",
+    "parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999": "ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999",
+    "parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b": "ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b",
+    "rotule_ball_2": "ah_rotule_ball_2",
+    "m2_rod_l18": "ah_m2_rod_l18",
+    "custom_servo_horn_2": "ah_custom_servo_horn_2",
+    "ball_link_2": "ah_ball_link_2",
+    "rotule_ball_3": "ah_rotule_ball_3",
+    "std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2": "ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2",
+    "parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2": "ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2",
+    "parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2": "ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2",
+    "rotule_ball_4": "ah_rotule_ball_4",
+    "ball_link_3": "ah_ball_link_3",
+    "custom_servo_horn_3": "ah_custom_servo_horn_3",
+    "ball_link_4": "ah_ball_link_4",
+    "rotule_ball_5": "ah_rotule_ball_5",
+    "std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3": "ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3",
+    "parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3": "ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3",
+    "parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3": "ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3",
+    "rotule_ball_6": "ah_rotule_ball_6",
+    "ball_link_5": "ah_ball_link_5",
+    "custom_servo_horn_4": "ah_custom_servo_horn_4",
+    "ball_link_6": "ah_ball_link_6",
+    "rotule_ball_7": "ah_rotule_ball_7",
+    "std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4": "ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4",
+    "parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4": "ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4",
+    "parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4": "ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4",
+    "rotule_ball_8": "ah_rotule_ball_8",
+    "ball_link_7": "ah_ball_link_7"
+  }
+}

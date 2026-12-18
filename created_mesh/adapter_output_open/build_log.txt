@@ -1,0 +1,2 @@
+Open-frame revision: two board-end supports, no enclosing tray or board compartment
+SUCCESS: open STEP exported and reopened; two valid solids; both board ends supported

@@ -1,0 +1,81 @@
+{
+  "status": "GENERATED_AND_REOPENED_IN_OPENCASCADE",
+  "revision": "open_frame_two_end_supports",
+  "units": "mm",
+  "mating_plane_distance_mm": 50,
+  "board_user_dimensions_mm": [
+    46,
+    10,
+    13
+  ],
+  "board_clearance_mm": [
+    48,
+    12,
+    15
+  ],
+  "cable_hole_mm": [
+    10,
+    5
+  ],
+  "cable_hole_location": "Lower rim, x=10 mm, z=12.5 mm, through Y direction; clear of service screw",
+  "side_openings_mm": [
+    32,
+    26
+  ],
+  "window_corner_radius_mm": 2,
+  "structural_posts": 4,
+  "supports": {
+    "count": 2,
+    "centres_x_mm": [
+      -22,
+      22
+    ],
+    "width_mm": 5.5,
+    "thickness_mm": 2.5,
+    "top_z_mm": 22,
+    "board_end_overlap_mm": 3.75,
+    "open_gap_between_supports_mm": 38.5,
+    "optional_tie_hole_diameter_mm": 2.2
+  },
+  "solid_count": 2,
+  "overlap_volumes_mm3": {
+    "01_Open_frame__board_clearance": 0.0,
+    "02_Piper_flange__board_clearance": 0.0,
+    "frame__flange": 0.0
+  },
+  "board_support_test_slice_volumes_mm3": [
+    0.3749999999999254,
+    0.3749999999999254
+  ],
+  "step_files": {
+    "01_Open_frame.step": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 26055.39158101357,
+      "roundtrip_volume_error_mm3": 0.00015197844186332077,
+      "roundtrip_bounds_error_mm": 0.0,
+      "size_bytes": 848463
+    },
+    "02_Piper_flange.step": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 21641.09954047138,
+      "roundtrip_volume_error_mm3": 3.637978807091713e-12,
+      "roundtrip_bounds_error_mm": 0.0,
+      "size_bytes": 397102
+    },
+    "Piper_AmazingHand_50mm_open.step": {
+      "valid": true,
+      "solid_count": 2,
+      "volume_mm3": 47696.49112148495,
+      "roundtrip_volume_error_mm3": 0.00015197844186332077,
+      "roundtrip_bounds_error_mm": 0.0,
+      "size_bytes": 1266942
+    }
+  },
+  "hand_top_interface_preservation": "Verified unchanged in z42..50",
+  "piper_interface_preservation": "Same flange copied from previous validated model",
+  "housing_material_volume_reduction_percent": 33.90151718440999,
+  "physical_validation": "Geometry and clearance verified; structural strength not physically tested",
+  "reference_board_marker": "Thin display plate only. Actual PCB thickness/components were not modeled."
+}

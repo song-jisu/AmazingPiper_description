@@ -1,0 +1,2729 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="AmazingPiper">
+  <!--Right Amazing Hand + supplied six-axis Piper + recovered OEM D-receiver + latest STEP adapter. Kinematic model; unvalidated dynamic parameters.-->
+  <link name="base_link" />
+  <joint name="piper_base_fixed" type="fixed">
+    <parent link="base_link" />
+    <child link="piper_base_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <link name="piper_base_link">
+    <inertial>
+      <origin xyz="-0.00473641164191482 2.56829134630247E-05 0.041451518036016" rpy="0 0 0" />
+      <mass value="1.02" />
+      <inertia ixx="0.00267433" ixy="-0.00000073" ixz="-0.00017389" iyy="0.00282612" iyz="0.0000004" izz="0.00089624" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/base_link.STL" />
+      </geometry>
+      <material name="piper_base_link_material_0">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="piper_link1">
+    <inertial>
+      <origin xyz="0.000121504734057468 0.000104632162460536 -0.00438597309559853" rpy="0 0 0" />
+      <mass value="0.71" />
+      <inertia ixx="0.00048916" ixy="-0.00000036" ixz="-0.00000224" iyy="0.00040472" iyz="-0.00000242" izz="0.00043982" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link1.STL" />
+      </geometry>
+      <material name="piper_link1_material_0">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint1" type="revolute">
+    <origin xyz="0 0 0.123" rpy="0 0 0" />
+    <parent link="piper_base_link" />
+    <child link="piper_link1" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.618" upper="2.168" effort="100" velocity="5" />
+  </joint>
+  <link name="piper_link2">
+    <inertial>
+      <origin xyz="0.198666145229743 -0.010926924140076 0.00142121714502687" rpy="0 0 0" />
+      <mass value="1.17" />
+      <inertia ixx="0.00116918" ixy="-0.00180037" ixz="0.00025146" iyy="0.06785384" iyz="-0.00000455" izz="0.06774489" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link2.STL" />
+      </geometry>
+      <material name="piper_link2_material_0">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint2" type="revolute">
+    <origin xyz="0 0 0" rpy="1.5708 -0.1359 -3.1416" />
+    <parent link="piper_link1" />
+    <child link="piper_link2" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="3.14" effort="100" velocity="5" />
+  </joint>
+  <link name="piper_link3">
+    <inertial>
+      <origin xyz="-0.0202737662122021 -0.133914995944595 -0.000458682652737356" rpy="0 0 0" />
+      <mass value="0.5" />
+      <inertia ixx="0.01361711" ixy="0.00165794" ixz="-0.00000048" iyy="0.00045024" iyz="-0.00000045" izz="0.01380322" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link3.STL" />
+      </geometry>
+      <material name="piper_link3_material_0">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint3" type="revolute">
+    <origin xyz="0.28503 0 0" rpy="0 0 -1.7939" />
+    <parent link="piper_link2" />
+    <child link="piper_link3" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.967" upper="0" effort="100" velocity="5" />
+  </joint>
+  <link name="piper_link4">
+    <inertial>
+      <origin xyz="-9.66635791618542E-05 0.000876064475651083 -0.00496880904640868" rpy="0 0 0" />
+      <mass value="0.38" />
+      <inertia ixx="0.00018501" ixy="0.00000054" ixz="0.00000120" iyy="0.00018965" iyz="-0.00000841" izz="0.00015484" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link4.STL" />
+      </geometry>
+      <material name="piper_link4_material_0">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint4" type="revolute">
+    <origin xyz="-0.021984 -0.25075 0" rpy="1.5708 0 0" />
+    <parent link="piper_link3" />
+    <child link="piper_link4" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.745" upper="1.745" effort="100" velocity="5" />
+  </joint>
+  <link name="piper_link5">
+    <inertial>
+      <origin xyz="-4.10554118924211E-05 -0.0566486692356075 -0.0037205791677906" rpy="0 0 0" />
+      <mass value="0.383" />
+      <inertia ixx="0.00166169" ixy="0.00000006" ixz="-0.00000007" iyy="0.00018510" iyz="0.00001026" izz="0.00164321" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link5.STL" />
+      </geometry>
+      <material name="piper_link5_material_0">
+        <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint5" type="revolute">
+    <origin xyz="0 0 0" rpy="-1.5708 0 0" />
+    <parent link="piper_link4" />
+    <child link="piper_link5" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.22" upper="1.22" effort="100" velocity="5" />
+  </joint>
+  <link name="piper_link6">
+    <inertial>
+      <origin xyz="-8.82590762930069E-05 9.0598378529832E-06 -0.002" rpy="0 0 0" />
+      <mass value="0.007" />
+      <inertia ixx="5.73015540542155E-07" ixy="-1.98305403089247E-22" ixz="-7.2791893904596E-23" iyy="5.73015540542155E-07" iyz="-3.4146026640245E-24" izz="1.06738869138926E-06" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link6.STL" />
+      </geometry>
+      <material name="piper_link6_material_0">
+        <color rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="joint6" type="revolute">
+    <origin xyz="8.8259E-05 -0.091 0" rpy="1.5708 0 0" />
+    <parent link="piper_link5" />
+    <child link="piper_link6" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.0944" upper="2.0944" effort="100" velocity="3" />
+  </joint>
+  <link name="piper_d_receiver">
+    <visual name="piper_d_receiver">
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/d_receiver.stl" scale="1 1 1" />
+      </geometry>
+      <material name="piper_d_receiver_material">
+        <color rgba="0.35 0.4 0.45 1" />
+      </material>
+    </visual>
+    <collision name="piper_d_receiver_collision">
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/piper/d_receiver.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0 0 -0.004" rpy="0 -0 0" />
+      <mass value="0.05" />
+      <inertia ixx="1.1e-05" ixy="0" ixz="0" iyy="1.1e-05" iyz="0" izz="2e-05" />
+    </inertial>
+  </link>
+  <joint name="piper_d_receiver_mount" type="fixed">
+    <origin xyz="-8.82688619955e-05 9.00246311915e-06 0.00800000235901" rpy="0 0 0.261796289799" />
+    <parent link="piper_link6" />
+    <child link="piper_d_receiver" />
+  </joint>
+  <link name="adapter_piper_flange">
+    <visual name="adapter_piper_flange">
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/adapter/piper_flange.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="adapter_piper_flange_material">
+        <color rgba="0.55 0.6 0.66 1" />
+      </material>
+    </visual>
+    <collision name="adapter_piper_flange_collision">
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/adapter/piper_flange.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.000115129978151 -1.4926424976e-12 0.00283327466411" rpy="0 -0 0" />
+      <mass value="0.028099283304" />
+      <inertia ixx="7.98229258798e-06" ixy="1.1123144159e-15" ixz="-1.87261294944e-08" iyy="8.52901408987e-06" iyz="-2.48411006736e-16" izz="1.5439759758e-05" />
+    </inertial>
+  </link>
+  <link name="adapter_open_frame">
+    <visual name="adapter_open_frame">
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/adapter/open_frame.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="adapter_open_frame_material">
+        <color rgba="0.3 0.57 0.78 1" />
+      </material>
+    </visual>
+    <collision name="adapter_open_frame_collision">
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/adapter/open_frame.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.000119619916452 -0.00031792039872 0.025395221089" rpy="0 -0 0" />
+      <mass value="0.031252946708" />
+      <inertia ixx="2.14705823748e-05" ixy="1.00540894299e-07" ixz="-4.94068493467e-08" iyy="2.17015576564e-05" iyz="-1.31708290193e-07" izz="2.52145912636e-05" />
+    </inertial>
+  </link>
+  <joint name="receiver_to_adapter" type="fixed">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="piper_d_receiver" />
+    <child link="adapter_piper_flange" />
+  </joint>
+  <joint name="adapter_frame_fixed" type="fixed">
+    <origin xyz="0 0 0" rpy="0 0 1.5707963267948966" />
+    <parent link="adapter_piper_flange" />
+    <child link="adapter_open_frame" />
+  </joint>
+  <link name="ah_r_wrist_interface">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 -0 0" />
+      <mass value="1e-09" />
+      <inertia ixx="1e-09" ixy="0" ixz="0" iyy="1e-09" iyz="0" izz="1e-09" />
+    </inertial>
+    <visual name="ah_r_wrist_interface_part_0">
+      <origin xyz="-0.022075 0.03055 0.0698" rpy="-5.01528057281e-16 -8.33050726411e-16 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_0_material">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_0_collision">
+      <origin xyz="-0.022075 0.03055 0.0698" rpy="-5.01528057281e-16 -8.33050726411e-16 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_1">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_1_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_1_collision">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_1.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_2">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/r_hand_plate.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_2_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_2_collision">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/r_hand_plate.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_3">
+      <origin xyz="-0.00443741 0.0191037 0.019125" rpy="-1.57079632679 -0 -1.22173091211" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_3_material">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_3_collision">
+      <origin xyz="-0.00443741 0.0191037 0.019125" rpy="-1.57079632679 -0 -1.22173091211" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_4">
+      <origin xyz="-0.0115 -0.0083 0.0961543" rpy="1.57079632679 0.104719793816 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_4_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_4_collision">
+      <origin xyz="-0.0115 -0.0083 0.0961543" rpy="1.57079632679 0.104719793816 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_5">
+      <origin xyz="-0.0115 -0.0405 0.0851417" rpy="1.57079632679 0.235618531958 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_5_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_5_collision">
+      <origin xyz="-0.0115 -0.0405 0.0851417" rpy="1.57079632679 0.235618531958 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_6">
+      <origin xyz="-0.015 -0.0083 0.0961543" rpy="-1.57079632679 0.104719793816 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/bushing_0608_04.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_6_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual name="ah_r_wrist_interface_part_7">
+      <origin xyz="-0.015 0.0245 0.1022" rpy="-1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/bushing_0608_04.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_7_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual name="ah_r_wrist_interface_part_8">
+      <origin xyz="-0.015 -0.0405 0.0851417" rpy="-1.57079632679 0.235618531958 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/bushing_0608_04.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_8_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual name="ah_r_wrist_interface_part_9">
+      <origin xyz="-0.025 -0.0083 0.0961543" rpy="1.57079632679 0.104719793816 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/bushing_0608_04.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_9_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual name="ah_r_wrist_interface_part_10">
+      <origin xyz="0.0280778 0.0245 0.0297" rpy="3.14159265359 -2.8331671279e-16 1.91986284126" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_10_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_10_collision">
+      <origin xyz="0.0280778 0.0245 0.0297" rpy="3.14159265359 -2.8331671279e-16 1.91986284126" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_11">
+      <origin xyz="-0.022075 -0.0109301 0.0632994" rpy="0 -0.104719686067 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_11_material">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_11_collision">
+      <origin xyz="-0.022075 -0.0109301 0.0632994" rpy="0 -0.104719686067 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_12">
+      <origin xyz="-0.022075 0.01845 0.0698" rpy="-4.25707000496e-16 -6.83171853765e-16 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_12_material">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_12_collision">
+      <origin xyz="-0.022075 0.01845 0.0698" rpy="-4.25707000496e-16 -6.83171853765e-16 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_13">
+      <origin xyz="-0.0109 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_13_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_13_collision">
+      <origin xyz="-0.0109 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_14">
+      <origin xyz="-0.022075 0.00110358 0.0645642" rpy="0 -0.104719686067 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_14_material">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_14_collision">
+      <origin xyz="-0.022075 0.00110358 0.0645642" rpy="0 -0.104719686067 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_15">
+      <origin xyz="-0.022075 -0.0388192 0.0522246" rpy="0 -0.235619621209 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_15_material">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_15_collision">
+      <origin xyz="-0.022075 -0.0388192 0.0522246" rpy="0 -0.235619621209 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_16">
+      <origin xyz="-0.0115 -0.0083 0.0961543" rpy="1.57079632679 0.104719793816 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_16_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_16_collision">
+      <origin xyz="-0.0115 -0.0083 0.0961543" rpy="1.57079632679 0.104719793816 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_1.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_17">
+      <origin xyz="0.0280778 0.0245 0.0262" rpy="-1.67465577075e-15 -2.78609566557e-17 1.91986284126" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/bushing_0608_04.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_17_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual name="ah_r_wrist_interface_part_18">
+      <origin xyz="-0.022075 -0.0270535 0.0550493" rpy="0 -0.235619621209 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_18_material">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_18_collision">
+      <origin xyz="-0.022075 -0.0270535 0.0550493" rpy="0 -0.235619621209 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_19">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/r_wrist_interface.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_19_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_19_collision">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/r_wrist_interface.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_20">
+      <origin xyz="-0.000298971 0.00773341 0.019125" rpy="-1.57079632679 -0 -1.22173091211" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_20_material">
+        <color rgba="0.262745 0.282353 0.301961 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_20_collision">
+      <origin xyz="-0.000298971 0.00773341 0.019125" rpy="-1.57079632679 -0 -1.22173091211" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/scs0009.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_21">
+      <origin xyz="-0.025 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/bushing_0608_04.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_21_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual name="ah_r_wrist_interface_part_22">
+      <origin xyz="-0.025 -0.0405 0.0851417" rpy="1.57079632679 0.235618531958 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/bushing_0608_04.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_22_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual name="ah_r_wrist_interface_part_23">
+      <origin xyz="0.0280778 0.0245 0.0162" rpy="3.14159265359 7.08190269878e-18 1.91986284126" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/bushing_0608_04.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_23_material">
+        <color rgba="0.301961 0.301961 0.301961 1" />
+      </material>
+    </visual>
+    <visual name="ah_r_wrist_interface_part_24">
+      <origin xyz="-0.0115 -0.0405 0.0851417" rpy="1.57079632679 0.235618531958 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_24_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_24_collision">
+      <origin xyz="-0.0115 -0.0405 0.0851417" rpy="1.57079632679 0.235618531958 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_1.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_wrist_interface_part_25">
+      <origin xyz="0.0280778 0.0245 0.0297" rpy="3.14159265359 1.88029444659e-16 1.91986284126" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_r_wrist_interface_part_25_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_wrist_interface_part_25_collision">
+      <origin xyz="0.0280778 0.0245 0.0297" rpy="3.14159265359 1.88029444659e-16 1.91986284126" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/finger_frame_1.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_palm_shell">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/r_palm_shell.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="ah_r_palm_shell_material">
+        <color rgba="0.92 0.93 0.95 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_palm_shell_collision">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/r_palm_shell.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+    <visual name="ah_r_top_shell">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/r_top_shell.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <material name="ah_r_top_shell_material">
+        <color rgba="0.92 0.93 0.95 1" />
+      </material>
+    </visual>
+    <collision name="ah_r_top_shell_collision">
+      <origin xyz="-0.0115 0.0245 0.1022" rpy="1.57079632679 -0 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/r_top_shell.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="ah_custom_servo_horn">
+    <inertial>
+      <origin xyz="-0.005 1.45507e-17 -0.00655938" rpy="0 -0 0" />
+      <mass value="0.000410988" />
+      <inertia ixx="4.63584e-09" ixy="-5.13695e-25" ixz="3.61104e-25" iyy="4.63584e-09" iyz="-1.47358e-24" izz="1e-09" />
+    </inertial>
+    <visual name="ah_custom_servo_horn_part_0">
+      <origin xyz="-0.005 1.38778e-17 -0.0069" rpy="1.941622e-16 -6.66134e-16 6.15606e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_part_0_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_custom_servo_horn_part_1">
+      <origin xyz="-0.005 1.38778e-17 -0.0114" rpy="3.14159265359 1.66533353509e-16 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_part_1_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_custom_servo_horn_part_2">
+      <origin xyz="0 1.38778e-17 -0.0025" rpy="3.14159265359 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/custom_servo_horn.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_part_2_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_finger1_motor1" type="revolute">
+    <origin xyz="-0.00755 0.03055 0.0698" rpy="1.57079632679 -0 -1.57079632679" />
+    <parent link="ah_r_wrist_interface" />
+    <child link="ah_custom_servo_horn" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.57079632677" upper="1.57079632682" effort="1" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_ball_link">
+    <inertial>
+      <origin xyz="-1.37305e-13 -0.0165 -1.37299e-13" rpy="0 -0 0" />
+      <mass value="0.000463323" />
+      <inertia ixx="6.40121e-08" ixy="6.66021e-19" ixz="-4.97671e-14" iyy="1.59688e-09" iyz="-6.66027e-19" izz="6.40121e-08" />
+    </inertial>
+    <visual name="ah_ball_link_part_0">
+      <origin xyz="-1.04083e-17 -0.033 0" rpy="0 -1.57079632679 3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_part_0_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_part_1">
+      <origin xyz="-3.46945e-18 0 0" rpy="-5.0008e-17 1.665334e-16 1.430042e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_part_1_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_part_2">
+      <origin xyz="6.93889e-18 -0.03325 -2.77556e-17" rpy="2.22044e-16 1.535364e-16 3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/m2_rod_l18.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_part_2_material">
+        <color rgba="0.811765 0.858824 0.898039 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_part_3">
+      <origin xyz="-6.93889e-18 -0.033 0" rpy="-6.66134e-16 2.53796e-16 3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_part_3_material">
+        <color rgba="0.501961 0.501961 0.501961 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_ball_link__rz" />
+  <joint name="ah_passive_ball1_rz" type="continuous">
+    <origin xyz="-0.005 1.94289e-16 -0.0069" rpy="3.07273441126 0.942325663768 -0.157455193701" />
+    <parent link="ah_custom_servo_horn" />
+    <child link="ah_ball_link__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_ball_link__ry" />
+  <joint name="ah_passive_ball1_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link__rz" />
+    <child link="ah_ball_link__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball1_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link__ry" />
+    <child link="ah_ball_link" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_rotule_ball">
+    <inertial>
+      <origin xyz="-0.0054579 -0.0141744 -0.00370248" rpy="0 -0 0" />
+      <mass value="0.00277119" />
+      <inertia ixx="7.66485e-07" ixy="1.1411e-07" ixz="-1.27899e-08" iyy="1.05617e-07" iyz="-3.77417e-08" izz="7.96842e-07" />
+    </inertial>
+    <visual name="ah_rotule_ball_part_0">
+      <origin xyz="-0.0129642 -0.00307086 0.00472763" rpy="-0.432511414831 0.619056339519 -3.01181903992" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/link.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_part_0_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_rotule_ball_part_0_collision">
+      <origin xyz="-0.0129642 -0.00307086 0.00472763" rpy="-0.432511414831 0.619056339519 -3.01181903992" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/link.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_rotule_ball_part_1">
+      <origin xyz="0.0036341 0.000474272 0.0026112" rpy="-0.905423996179 0.348373575786 -1.17928075191" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_part_1_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_part_2">
+      <origin xyz="0 0 3.46945e-18" rpy="-2.60982222788 0.832224104162 0.801830504162" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_part_2_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_part_3">
+      <origin xyz="-0.0166361 -0.00217111 -0.0119535" rpy="2.23616865741 0.348373575786 -1.17928075191" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_part_3_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_part_4">
+      <origin xyz="-0.013002 -0.00169684 -0.0093423" rpy="0.531770425708 0.832224104162 0.801830504162" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_part_4_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_rotule_ball__rz" />
+  <joint name="ah_passive_ball2_rz" type="continuous">
+    <origin xyz="-1.04083e-17 -0.033 0" rpy="0 -1.57079632679 3.3804714138e-16" />
+    <parent link="ah_ball_link" />
+    <child link="ah_rotule_ball__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_rotule_ball__ry" />
+  <joint name="ah_passive_ball2_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_rotule_ball__rz" />
+    <child link="ah_rotule_ball__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball2_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_rotule_ball__ry" />
+    <child link="ah_rotule_ball" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default">
+    <inertial>
+      <origin xyz="-0.00530874 -0.00868244 0.00225" rpy="0 -0 0" />
+      <mass value="0.00201325" />
+      <inertia ixx="9.34482e-08" ixy="-4.54529e-08" ixz="-5.37151e-21" iyy="4.69015e-08" iyz="1.88891e-21" izz="1.16807e-07" />
+    </inertial>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_part_0">
+      <origin xyz="-0.0113198 -0.0185136 0.00225" rpy="0 1.57079632679 1.02201174621" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_part_0_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_part_1">
+      <origin xyz="-0.0031299 -0.00511895 0.00225" rpy="0 1.57079632679 -2.11958090738" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/gimbal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_part_1_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_part_1_collision">
+      <origin xyz="-0.0031299 -0.00511895 0.00225" rpy="0 1.57079632679 -2.11958090738" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/gimbal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_part_2">
+      <origin xyz="-0.0103287 -0.0168926 0.00225" rpy="0 1.57079632679 -2.11958090738" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/plain_washer_large_grade_a_m2_5__9a369f0dc77bf9c598cdf3fb468977e5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_part_3">
+      <origin xyz="8.32667e-17 -4.85723e-17 0.00225" rpy="5.99732769211e-14 -7.91471160852e-15 1.02201199437" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_part_3_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_passive2__1" type="continuous">
+    <origin xyz="-0.0116897 -0.000368272 -0.00081146" rpy="-0.905423996179 0.348373575786 -1.17928075191" />
+    <parent link="ah_rotule_ball" />
+    <child link="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999">
+    <inertial>
+      <origin xyz="0.014571 -0.0133924 0.00225" rpy="0 -0 0" />
+      <mass value="0.00540375" />
+      <inertia ixx="3.60212e-07" ixy="3.36413e-07" ixz="4.59414e-20" iyy="5.51031e-07" iyz="6.20919e-20" izz="7.69492e-07" />
+    </inertial>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_0">
+      <origin xyz="0.0194851 -0.0165558 -0.00735" rpy="-3.08143233176e-14 -8.06016209667e-14 1.03054102642" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_0_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_1">
+      <origin xyz="0.0194851 -0.0165558 0.01185" rpy="3.14159265359 -5.68365170616e-14 1.03054102642" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_1_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_2">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_2_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_2_collision">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_3">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal_shell.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_3_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_3_collision">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal_shell.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_4">
+      <origin xyz="5.55112e-17 6.93889e-17 0.00225" rpy="-3.14159265359 6.44629357717e-14 -2.11105162717" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_part_4_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_passive4__1" type="continuous">
+    <origin xyz="0.00373407 -0.0482013 -0.00704062" rpy="2.23616865741 0.348373575786 -1.17928075191" />
+    <parent link="ah_rotule_ball" />
+    <child link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_site_tip1" />
+  <joint name="ah_site_tip1_fixed" type="fixed">
+    <origin xyz="0.0272563 -0.0277177 0.00225" rpy="-1.57079632679 -0 -2.15215497975" />
+    <parent link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999" />
+    <child link="ah_site_tip1" />
+  </joint>
+  <link name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b">
+    <inertial>
+      <origin xyz="-0.0249171 -0.00392936 0.0052354" rpy="0 -0 0" />
+      <mass value="0.0101851" />
+      <inertia ixx="4.96149e-07" ixy="2.45138e-08" ixz="1.19032e-10" iyy="2.52849e-06" iyz="3.03943e-10" izz="2.3577e-06" />
+    </inertial>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_0">
+      <origin xyz="-0.022 -0.004 -0.00655" rpy="3.29400218072e-16 -1.41626090535e-16 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_0_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_1">
+      <origin xyz="-0.022 -0.004 0.01685" rpy="-3.14159265359 -2.385018109e-16 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_1_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_2">
+      <origin xyz="-0.052 0 0.00515" rpy="-1.58044680649e-16 -1.03534542863e-18 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_3">
+      <origin xyz="-5.55112e-17 -4.16334e-17 0.00515" rpy="2.19682876849e-16 -2.51343431758e-16 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_3_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_4">
+      <origin xyz="-0.052 -1.38778e-17 0.00515" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal_shell.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_4_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_4_collision">
+      <origin xyz="-0.052 -1.38778e-17 0.00515" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal_shell.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_5">
+      <origin xyz="-0.052 1.38778e-17 0.00525" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_5_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_part_5_collision">
+      <origin xyz="-0.052 1.38778e-17 0.00525" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="ah_passive_5__1" type="continuous">
+    <origin xyz="-0.000346366 -0.00598999 0.00655" rpy="-3.14159265359 -4.71614934265e-14 0.00396328273876" />
+    <parent link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999" />
+    <child link="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_rotule_ball_2">
+    <inertial>
+      <origin xyz="-0.005 2.84284e-17 -0.00655938" rpy="0 -0 0" />
+      <mass value="0.000410988" />
+      <inertia ixx="4.63584e-09" ixy="-1.2178e-24" ixz="2.21903e-24" iyy="4.63584e-09" iyz="1.16352e-24" izz="1e-09" />
+    </inertial>
+    <visual name="ah_rotule_ball_2_part_0">
+      <origin xyz="0 1.38778e-17 -0.0025" rpy="3.14159265359 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/custom_servo_horn.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_2_part_0_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_2_part_1">
+      <origin xyz="-0.005 2.77556e-17 -0.0069" rpy="4.36844e-15 -4.21884e-15 4.4811e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_2_part_1_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_2_part_2">
+      <origin xyz="-0.005 2.77556e-17 -0.0114" rpy="-3.14159265359 1.77899950078e-16 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_2_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_finger1_motor2" type="revolute">
+    <origin xyz="-0.00755 0.01845 0.0698" rpy="-1.57079632679 -0 1.57079632679" />
+    <parent link="ah_r_wrist_interface" />
+    <child link="ah_rotule_ball_2" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.57079632679" upper="1.57079632679" effort="1" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_m2_rod_l18">
+    <inertial>
+      <origin xyz="-1.37295e-13 -0.0165 -1.373e-13" rpy="0 -0 0" />
+      <mass value="0.000463323" />
+      <inertia ixx="6.40121e-08" ixy="6.66042e-19" ixz="-4.97671e-14" iyy="1.59688e-09" iyz="-6.66032e-19" izz="6.40121e-08" />
+    </inertial>
+    <visual name="ah_m2_rod_l18_part_0">
+      <origin xyz="0 1.38778e-17 0" rpy="-1.71296287888e-32 2.22044e-16 -1.542904e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_m2_rod_l18_part_0_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_m2_rod_l18_part_1">
+      <origin xyz="0 1.38778e-17 0" rpy="0 1.57079632679 4.89929388339e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_m2_rod_l18_part_1_material">
+        <color rgba="0.501961 0.501961 0.501961 1" />
+      </material>
+    </visual>
+    <visual name="ah_m2_rod_l18_part_2">
+      <origin xyz="1.9082e-17 0.00025 -9.1073e-18" rpy="0 1.57079632679 6.25104828548e-17" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/m2_rod_l18.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_m2_rod_l18_part_2_material">
+        <color rgba="0.811765 0.858824 0.898039 1" />
+      </material>
+    </visual>
+    <visual name="ah_m2_rod_l18_part_3">
+      <origin xyz="1.12757e-17 -0.033 -3.90313e-18" rpy="0 -1.57079632679 -3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_m2_rod_l18_part_3_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_m2_rod_l18__rz" />
+  <joint name="ah_passive_ball3_rz" type="continuous">
+    <origin xyz="-0.005 0 -0.0069" rpy="3.07996567796 0.854241973535 -3.10757961536" />
+    <parent link="ah_rotule_ball_2" />
+    <child link="ah_m2_rod_l18__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_m2_rod_l18__ry" />
+  <joint name="ah_passive_ball3_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_m2_rod_l18__rz" />
+    <child link="ah_m2_rod_l18__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball3_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_m2_rod_l18__ry" />
+    <child link="ah_m2_rod_l18" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_custom_servo_horn_2">
+    <inertial>
+      <origin xyz="-0.005 5.48009e-18 -0.00655938" rpy="0 -0 0" />
+      <mass value="0.000410988" />
+      <inertia ixx="4.63584e-09" ixy="6.82528e-24" ixz="-1.65246e-24" iyy="4.63584e-09" iyz="1.18606e-24" izz="1e-09" />
+    </inertial>
+    <visual name="ah_custom_servo_horn_2_part_0">
+      <origin xyz="-0.005 2.77556e-17 -0.0069" rpy="-3.36084e-16 1.110224e-16 -2.80366e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_2_part_0_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_custom_servo_horn_2_part_1">
+      <origin xyz="-0.005 0 -0.0114" rpy="-3.14159265359 -5.40937934429e-17 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_2_part_1_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_custom_servo_horn_2_part_2">
+      <origin xyz="1.73472e-18 1.38778e-17 -0.0025" rpy="3.14159265359 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/custom_servo_horn.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_2_part_2_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_finger2_motor1" type="revolute">
+    <origin xyz="-0.00755 0.00110358 0.0645642" rpy="1.57079632679 0.104719793816 -1.57079632679" />
+    <parent link="ah_r_wrist_interface" />
+    <child link="ah_custom_servo_horn_2" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.57079632677" upper="1.57079632682" effort="1" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_ball_link_2">
+    <inertial>
+      <origin xyz="-1.37299e-13 -0.0165 -1.37299e-13" rpy="0 -0 0" />
+      <mass value="0.000463323" />
+      <inertia ixx="6.40121e-08" ixy="6.66029e-19" ixz="-4.97671e-14" iyy="1.59688e-09" iyz="-6.66028e-19" izz="6.40121e-08" />
+    </inertial>
+    <visual name="ah_ball_link_2_part_0">
+      <origin xyz="0 6.93889e-18 -4.33681e-19" rpy="0 0 -4.85354e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_2_part_0_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_2_part_1">
+      <origin xyz="0 -0.033 0" rpy="0 -1.57079632679 -3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_2_part_1_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_2_part_2">
+      <origin xyz="0 0.00025 2.60209e-18" rpy="0 1.57079632679 -2.35514285674e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/m2_rod_l18.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_2_part_2_material">
+        <color rgba="0.811765 0.858824 0.898039 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_2_part_3">
+      <origin xyz="0 4.71845e-16 1.60462e-17" rpy="0 1.57079632679 1.44010312442e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_2_part_3_material">
+        <color rgba="0.501961 0.501961 0.501961 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_ball_link_2__rz" />
+  <joint name="ah_passive_ball4_rz" type="continuous">
+    <origin xyz="-0.005 0 -0.0069" rpy="0.0404614264713 -0.000226683202316 3.03985996631" />
+    <parent link="ah_custom_servo_horn_2" />
+    <child link="ah_ball_link_2__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_ball_link_2__ry" />
+  <joint name="ah_passive_ball4_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_2__rz" />
+    <child link="ah_ball_link_2__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball4_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_2__ry" />
+    <child link="ah_ball_link_2" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_rotule_ball_3">
+    <inertial>
+      <origin xyz="0.000207771 -0.0141744 0.00659195" rpy="0 -0 0" />
+      <mass value="0.00277119" />
+      <inertia ixx="7.98533e-07" ixy="-9.75532e-08" ixz="-1.04582e-08" iyy="1.05617e-07" iyz="-7.02058e-08" izz="7.64793e-07" />
+    </inertial>
+    <visual name="ah_rotule_ball_3_part_0">
+      <origin xyz="7.23262e-05 -0.00169684 0.0160102" rpy="3.05145251023 -0.0552501186218 2.63574967932" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_3_part_0_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_3_part_1">
+      <origin xyz="-2.02154e-05 0.000474272 -0.00447489" rpy="3.08611797181 0.0900023214988 -2.08162968551" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_3_part_1_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_3_part_2">
+      <origin xyz="0.0114391 -0.00307086 0.00771803" rpy="-2.12173829682 -1.46511049067 -1.52818932041" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/link.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_3_part_2_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_rotule_ball_3_part_2_collision">
+      <origin xyz="0.0114391 -0.00307086 0.00771803" rpy="-2.12173829682 -1.46511049067 -1.52818932041" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/link.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_rotule_ball_3_part_3">
+      <origin xyz="9.25416e-05 -0.00217111 0.0204851" rpy="-0.0554746817836 0.0900023214988 -2.08162968551" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_3_part_3_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_3_part_4">
+      <origin xyz="4.33681e-19 1.38778e-17 -6.93889e-18" rpy="-0.0901401433621 -0.0552501186218 2.63574967932" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_3_part_4_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_rotule_ball_3__rz" />
+  <joint name="ah_passive_ball5_rz" type="continuous">
+    <origin xyz="0 -0.033 0" rpy="0 -1.57079632679 -3.28054452862e-16" />
+    <parent link="ah_ball_link_2" />
+    <child link="ah_rotule_ball_3__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_rotule_ball_3__ry" />
+  <joint name="ah_passive_ball5_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_rotule_ball_3__rz" />
+    <child link="ah_rotule_ball_3__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball5_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_rotule_ball_3__ry" />
+    <child link="ah_rotule_ball_3" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2">
+    <inertial>
+      <origin xyz="-0.00530874 -0.00868244 0.00225" rpy="0 -0 0" />
+      <mass value="0.00201325" />
+      <inertia ixx="9.34482e-08" ixy="-4.54529e-08" ixz="4.13712e-22" iyy="4.69015e-08" iyz="-1.1292e-21" izz="1.16807e-07" />
+    </inertial>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2_part_0">
+      <origin xyz="1.52656e-16 -9.71445e-17 0.00225" rpy="-1.02222036638e-14 -3.94206748182e-15 1.02201199437" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2_part_0_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2_part_1">
+      <origin xyz="-0.0113198 -0.0185136 0.00225" rpy="0 1.57079632679 1.02201174621" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2_part_1_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2_part_2">
+      <origin xyz="-0.0103287 -0.0168926 0.00225" rpy="0 1.57079632679 -2.11958090738" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/plain_washer_large_grade_a_m2_5__9a369f0dc77bf9c598cdf3fb468977e5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2_part_3">
+      <origin xyz="-0.0031299 -0.00511895 0.00225" rpy="0 1.57079632679 -2.11958090738" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/gimbal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2_part_3_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2_part_3_collision">
+      <origin xyz="-0.0031299 -0.00511895 0.00225" rpy="0 1.57079632679 -2.11958090738" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/gimbal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="ah_passive2__2" type="continuous">
+    <origin xyz="0.00620709 -0.000368272 0.00993876" rpy="3.08611797181 0.0900023214988 -2.08162968551" />
+    <parent link="ah_rotule_ball_3" />
+    <child link="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_2" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2">
+    <inertial>
+      <origin xyz="0.014571 -0.0133924 0.00225" rpy="0 -0 0" />
+      <mass value="0.00540375" />
+      <inertia ixx="3.60212e-07" ixy="3.36413e-07" ixz="-3.94368e-22" iyy="5.51031e-07" iyz="-1.61985e-22" izz="7.69492e-07" />
+    </inertial>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_0">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_0_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_0_collision">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_1">
+      <origin xyz="0.0194851 -0.0165558 0.01185" rpy="-3.14159265359 6.50309792983e-15 1.03054102642" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_1_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_2">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal_shell.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_2_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_2_collision">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal_shell.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_3">
+      <origin xyz="0.0194851 -0.0165558 -0.00735" rpy="9.79382502421e-15 6.57467984911e-15 1.03054102642" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_3_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_4">
+      <origin xyz="2.77556e-17 1.38778e-17 0.00225" rpy="3.14159265359 -1.42809122571e-17 -2.11105162717" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2_part_4_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_passive4__2" type="continuous">
+    <origin xyz="-0.00789165 -0.0482013 0.00111154" rpy="-0.0554746817836 0.0900023214988 -2.08162968551" />
+    <parent link="ah_rotule_ball_3" />
+    <child link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_site_tip2" />
+  <joint name="ah_site_tip2_fixed" type="fixed">
+    <origin xyz="0.0272563 -0.0277177 0.00225" rpy="-1.57079632679 -0 -2.15215497975" />
+    <parent link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2" />
+    <child link="ah_site_tip2" />
+  </joint>
+  <link name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2">
+    <inertial>
+      <origin xyz="-0.0249171 -0.00392936 0.0052354" rpy="0 -0 0" />
+      <mass value="0.0101851" />
+      <inertia ixx="4.96149e-07" ixy="2.45138e-08" ixz="1.19032e-10" iyy="2.52849e-06" iyz="3.03943e-10" izz="2.3577e-06" />
+    </inertial>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_0">
+      <origin xyz="0 1.38778e-17 0.00515" rpy="-2.0744130662e-16 1.06576232451e-16 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_0_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_1">
+      <origin xyz="-0.022 -0.004 0.01685" rpy="3.14159265359 5.76805207698e-17 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_1_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_2">
+      <origin xyz="-0.022 -0.004 -0.00655" rpy="-9.76395368735e-16 2.79677615976e-16 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_2_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_3">
+      <origin xyz="-0.052 2.08167e-17 0.00525" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_3_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_3_collision">
+      <origin xyz="-0.052 2.08167e-17 0.00525" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_4">
+      <origin xyz="-0.052 2.77556e-17 0.00515" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal_shell.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_4_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_4_collision">
+      <origin xyz="-0.052 2.77556e-17 0.00515" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal_shell.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_5">
+      <origin xyz="-0.052 2.77556e-17 0.00515" rpy="2.49225364761e-16 2.49225364761e-16 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2_part_5_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_passive_5__2" type="continuous">
+    <origin xyz="-0.000346366 -0.00598999 0.00655" rpy="3.14159265359 1.08325135683e-14 0.00396328273876" />
+    <parent link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_2" />
+    <child link="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_2" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_rotule_ball_4">
+    <inertial>
+      <origin xyz="-0.005 -1.91124e-17 -0.00655938" rpy="0 -0 0" />
+      <mass value="0.000410988" />
+      <inertia ixx="4.63584e-09" ixy="-1.64426e-23" ixz="6.21326e-24" iyy="4.63584e-09" iyz="6.1495e-24" izz="1e-09" />
+    </inertial>
+    <visual name="ah_rotule_ball_4_part_0">
+      <origin xyz="-0.005 -1.38778e-17 -0.0114" rpy="3.14159265359 -1.47821164265e-15 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_4_part_0_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_4_part_1">
+      <origin xyz="-0.005 -1.38778e-17 -0.0069" rpy="1.959816e-16 -8.04912e-16 2.2297e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_4_part_1_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_4_part_2">
+      <origin xyz="0 0 -0.0025" rpy="3.14159265359 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/custom_servo_horn.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_4_part_2_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_finger2_motor2" type="revolute">
+    <origin xyz="-0.00755 -0.0109301 0.0632994" rpy="-1.57079632679 -0.104719793816 1.57079632679" />
+    <parent link="ah_r_wrist_interface" />
+    <child link="ah_rotule_ball_4" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.57079632679" upper="1.57079632679" effort="1" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_ball_link_3">
+    <inertial>
+      <origin xyz="-1.37298e-13 -0.0165 -1.373e-13" rpy="0 -0 0" />
+      <mass value="0.000463323" />
+      <inertia ixx="6.40121e-08" ixy="6.66118e-19" ixz="-4.97671e-14" iyy="1.59688e-09" iyz="-6.66e-19" izz="6.40121e-08" />
+    </inertial>
+    <visual name="ah_ball_link_3_part_0">
+      <origin xyz="0 -0.033 -4.33681e-19" rpy="0 -1.57079632679 -3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_3_part_0_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_3_part_1">
+      <origin xyz="1.73472e-18 0 -8.67362e-19" rpy="-1.7031073545e-32 4.4409e-16 -7.6701e-17" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_3_part_1_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_3_part_2">
+      <origin xyz="1.73472e-18 -0.03325 -1.73472e-18" rpy="4.4409e-16 3.0346e-16 3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/m2_rod_l18.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_3_part_2_material">
+        <color rgba="0.811765 0.858824 0.898039 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_3_part_3">
+      <origin xyz="-1.73472e-18 -0.033 -1.30104e-18" rpy="7.10542e-15 8.41e-15 -3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_3_part_3_material">
+        <color rgba="0.501961 0.501961 0.501961 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_ball_link_3__rz" />
+  <joint name="ah_passive_ball6_rz" type="continuous">
+    <origin xyz="-0.005 0 -0.0069" rpy="0.0404614110774 -0.000817719881769 0.0804764301913" />
+    <parent link="ah_rotule_ball_4" />
+    <child link="ah_ball_link_3__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_ball_link_3__ry" />
+  <joint name="ah_passive_ball6_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_3__rz" />
+    <child link="ah_ball_link_3__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball6_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_3__ry" />
+    <child link="ah_ball_link_3" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_custom_servo_horn_3">
+    <inertial>
+      <origin xyz="-0.005 -2.58963e-18 -0.00655938" rpy="0 -0 0" />
+      <mass value="0.000410988" />
+      <inertia ixx="4.63584e-09" ixy="4.09994e-25" ixz="-7.83529e-24" iyy="4.63584e-09" iyz="7.96981e-24" izz="1e-09" />
+    </inertial>
+    <visual name="ah_custom_servo_horn_3_part_0">
+      <origin xyz="-0.005 -6.93889e-18 -0.0069" rpy="-2.63074e-16 -7.494e-16 -1.206388e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_3_part_0_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_custom_servo_horn_3_part_1">
+      <origin xyz="-1.73472e-18 2.08167e-17 -0.0025" rpy="3.14159265359 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/custom_servo_horn.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_3_part_1_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <visual name="ah_custom_servo_horn_3_part_2">
+      <origin xyz="-0.005 0 -0.0114" rpy="-3.14159265359 -1.22786933236e-15 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_3_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_finger3_motor1" type="revolute">
+    <origin xyz="-0.00755 -0.0270535 0.0550493" rpy="1.57079632679 0.235618531958 -1.57079632679" />
+    <parent link="ah_r_wrist_interface" />
+    <child link="ah_custom_servo_horn_3" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.57079632679" upper="1.57079632679" effort="1" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_ball_link_4">
+    <inertial>
+      <origin xyz="-1.37304e-13 -0.0165 -1.37285e-13" rpy="0 -0 0" />
+      <mass value="0.000463323" />
+      <inertia ixx="6.40121e-08" ixy="6.65963e-19" ixz="-4.97671e-14" iyy="1.59688e-09" iyz="-6.65957e-19" izz="6.40121e-08" />
+    </inertial>
+    <visual name="ah_ball_link_4_part_0">
+      <origin xyz="-7.02021e-18 -1.38778e-17 -8.67362e-19" rpy="2.69521864024e-31 5.55112e-16 9.71054e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_4_part_0_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_4_part_1">
+      <origin xyz="-2.84603e-18 -0.033 4.98733e-17" rpy="0 -1.57079632679 3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_4_part_1_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_4_part_2">
+      <origin xyz="-7.31836e-18 0.00025 -4.33681e-19" rpy="0 1.57079632679 -1.39967925646e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/m2_rod_l18.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_4_part_2_material">
+        <color rgba="0.811765 0.858824 0.898039 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_4_part_3">
+      <origin xyz="-9.21572e-18 -1.11022e-16 -4.33681e-19" rpy="0 1.57079632679 -3.54555816871e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_4_part_3_material">
+        <color rgba="0.501961 0.501961 0.501961 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_ball_link_4__rz" />
+  <joint name="ah_passive_ball7_rz" type="continuous">
+    <origin xyz="-0.005 5.06539e-16 -0.0069" rpy="3.09234702484 0.606351991815 -0.1298027407" />
+    <parent link="ah_custom_servo_horn_3" />
+    <child link="ah_ball_link_4__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_ball_link_4__ry" />
+  <joint name="ah_passive_ball7_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_4__rz" />
+    <child link="ah_ball_link_4__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball7_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_4__ry" />
+    <child link="ah_ball_link_4" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_rotule_ball_5">
+    <inertial>
+      <origin xyz="-0.00392912 -0.0141744 -0.00529707" rpy="0 -0 0" />
+      <mass value="0.00277119" />
+      <inertia ixx="7.77768e-07" ixy="1.20172e-07" ixz="-1.94628e-08" iyy="1.05617e-07" iyz="2.05636e-09" izz="7.85559e-07" />
+    </inertial>
+    <visual name="ah_rotule_ball_5_part_0">
+      <origin xyz="-0.00918769 -0.00169684 -0.0131117" rpy="0.245191879597 0.574431488106 0.614195708602" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_5_part_0_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_5_part_1">
+      <origin xyz="-2.60209e-18 0 -8.40257e-19" rpy="-2.89640077399 0.574431488106 0.614195708602" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_5_part_1_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_5_part_2">
+      <origin xyz="-0.0117557 -0.00217111 -0.0167765" rpy="2.55322455745 0.205220395394 -1.09173386572" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_5_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_5_part_3">
+      <origin xyz="-0.0137982 -0.00307086 0.000181431" rpy="-0.358808308227 0.951682100925 -2.95896434413" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/link.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_5_part_3_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_rotule_ball_5_part_3_collision">
+      <origin xyz="-0.0137982 -0.00307086 0.000181431" rpy="-0.358808308227 0.951682100925 -2.95896434413" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/link.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_rotule_ball_5_part_4">
+      <origin xyz="0.00256799 0.000474272 0.00366477" rpy="-0.588368096143 0.205220395394 -1.09173386572" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_5_part_4_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_rotule_ball_5__rz" />
+  <joint name="ah_passive_ball8_rz" type="continuous">
+    <origin xyz="-2.84603e-18 -0.033 4.98733e-17" rpy="0 -1.57079632679 -5.29000561443e-15" />
+    <parent link="ah_ball_link_4" />
+    <child link="ah_rotule_ball_5__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_rotule_ball_5__ry" />
+  <joint name="ah_passive_ball8_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_rotule_ball_5__rz" />
+    <child link="ah_rotule_ball_5__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball8_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_rotule_ball_5__ry" />
+    <child link="ah_rotule_ball_5" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3">
+    <inertial>
+      <origin xyz="-0.00530874 -0.00868244 0.00225" rpy="0 -0 0" />
+      <mass value="0.00201325" />
+      <inertia ixx="9.34482e-08" ixy="-4.54529e-08" ixz="-9.47916e-23" iyy="4.69015e-08" iyz="-9.91331e-23" izz="1.16807e-07" />
+    </inertial>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3_part_0">
+      <origin xyz="-0.0031299 -0.00511895 0.00225" rpy="0 1.57079632679 -2.11958090738" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/gimbal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3_part_0_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3_part_0_collision">
+      <origin xyz="-0.0031299 -0.00511895 0.00225" rpy="0 1.57079632679 -2.11958090738" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/gimbal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3_part_1">
+      <origin xyz="-0.0113198 -0.0185136 0.00225" rpy="0 1.57079632679 1.02201174621" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3_part_1_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3_part_2">
+      <origin xyz="-0.0103287 -0.0168926 0.00225" rpy="0 1.57079632679 -2.11958090738" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/plain_washer_large_grade_a_m2_5__9a369f0dc77bf9c598cdf3fb468977e5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3_part_3">
+      <origin xyz="-4.02456e-16 2.98372e-16 0.00225" rpy="3.98293346794e-15 1.83988644675e-15 1.02201199437" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3_part_3_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_passive2__3" type="continuous">
+    <origin xyz="-0.010766 -0.000368272 -0.00462606" rpy="-0.588368096143 0.205220395394 -1.09173386572" />
+    <parent link="ah_rotule_ball_5" />
+    <child link="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_3" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3">
+    <inertial>
+      <origin xyz="0.014571 -0.0133924 0.00225" rpy="0 -0 0" />
+      <mass value="0.00540375" />
+      <inertia ixx="3.60212e-07" ixy="3.36413e-07" ixz="5.01568e-22" iyy="5.51031e-07" iyz="3.08634e-22" izz="7.69492e-07" />
+    </inertial>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_0">
+      <origin xyz="0.0194851 -0.0165558 -0.00735" rpy="-2.54914155533e-15 -1.49096833542e-15 1.03054102642" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_0_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_1">
+      <origin xyz="0.0194851 -0.0165558 0.01185" rpy="-3.14159265359 -4.66991033e-16 1.03054102642" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_1_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_2">
+      <origin xyz="2.77556e-17 1.38778e-17 0.00225" rpy="3.14159265359 4.54449789884e-16 -2.11105162717" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_3">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_3_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_3_collision">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_4">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal_shell.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_4_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3_part_4_collision">
+      <origin xyz="-0.0449404 0.0207565 0.00225" rpy="0 -1.57079632679 -2.11105258262" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal_shell.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="ah_passive4__3" type="continuous">
+    <origin xyz="0.00584954 -0.0482013 -0.00541263" rpy="2.55322455745 0.205220395394 -1.09173386572" />
+    <parent link="ah_rotule_ball_5" />
+    <child link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_site_tip3" />
+  <joint name="ah_site_tip3_fixed" type="fixed">
+    <origin xyz="0.0272563 -0.0277177 0.00225" rpy="-1.57079632679 -0 -2.15215497975" />
+    <parent link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3" />
+    <child link="ah_site_tip3" />
+  </joint>
+  <link name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3">
+    <inertial>
+      <origin xyz="-0.0249171 -0.00392936 0.0052354" rpy="0 -0 0" />
+      <mass value="0.0101851" />
+      <inertia ixx="4.96149e-07" ixy="2.45138e-08" ixz="1.19032e-10" iyy="2.52849e-06" iyz="3.03943e-10" izz="2.3577e-06" />
+    </inertial>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_0">
+      <origin xyz="-0.052 1.38778e-17 0.00515" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal_shell.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_0_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_0_collision">
+      <origin xyz="-0.052 1.38778e-17 0.00515" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal_shell.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_1">
+      <origin xyz="-0.022 -0.004 -0.00655" rpy="-1.30397521167e-15 1.79696990696e-15 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_1_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_2">
+      <origin xyz="-0.052 1.38778e-17 0.00525" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_2_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_2_collision">
+      <origin xyz="-0.052 1.38778e-17 0.00525" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_3">
+      <origin xyz="-0.052 6.93889e-18 0.00515" rpy="-1.1378900223e-15 1.68827631462e-15 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_3_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_4">
+      <origin xyz="-0.022 -0.004 0.01685" rpy="-3.14159265359 2.04193990443e-16 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_4_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_5">
+      <origin xyz="0 -6.93889e-18 0.00515" rpy="-6.43205342331e-15 3.3025129153e-15 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3_part_5_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_passive_5__3" type="continuous">
+    <origin xyz="-0.000346366 -0.00598999 0.00655" rpy="3.14159265359 2.58291215248e-17 0.00396328273876" />
+    <parent link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_3" />
+    <child link="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_3" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_rotule_ball_6">
+    <inertial>
+      <origin xyz="-0.005 2.08033e-17 -0.00655938" rpy="0 -0 0" />
+      <mass value="0.000410988" />
+      <inertia ixx="4.63584e-09" ixy="-6.35081e-25" ixz="7.08918e-25" iyy="4.63584e-09" iyz="2.67184e-25" izz="1e-09" />
+    </inertial>
+    <visual name="ah_rotule_ball_6_part_0">
+      <origin xyz="-0.005 1.38778e-17 -0.0069" rpy="-4.87548e-17 -1.665334e-16 1.14334e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_6_part_0_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_6_part_1">
+      <origin xyz="0 2.08167e-17 -0.0025" rpy="3.14159265359 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/custom_servo_horn.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_6_part_1_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_6_part_2">
+      <origin xyz="-0.005 2.08167e-17 -0.0114" rpy="-3.14159265359 -7.98464730232e-20 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_6_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_finger3_motor2" type="revolute">
+    <origin xyz="-0.00755 -0.0388192 0.0522246" rpy="-1.57079632679 -0.235618531958 1.57079632679" />
+    <parent link="ah_r_wrist_interface" />
+    <child link="ah_rotule_ball_6" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.57079632679" upper="1.57079632679" effort="1" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_ball_link_5">
+    <inertial>
+      <origin xyz="-1.37303e-13 -0.0165 -1.37299e-13" rpy="0 -0 0" />
+      <mass value="0.000463323" />
+      <inertia ixx="6.40121e-08" ixy="6.66105e-19" ixz="-4.97671e-14" iyy="1.59688e-09" iyz="-6.66013e-19" izz="6.40121e-08" />
+    </inertial>
+    <visual name="ah_ball_link_5_part_0">
+      <origin xyz="-3.46945e-18 0 0" rpy="1.325174e-17 -2.22044e-16 -4.47548e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_5_part_0_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_5_part_1">
+      <origin xyz="-3.46945e-18 -0.033 0" rpy="0 -1.57079632679 -3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_5_part_1_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_5_part_2">
+      <origin xyz="0 0.00025 -5.20417e-17" rpy="0 1.57079632679 4.54455973424e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/m2_rod_l18.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_5_part_2_material">
+        <color rgba="0.811765 0.858824 0.898039 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_5_part_3">
+      <origin xyz="-3.46945e-18 6.93889e-18 -4.85723e-17" rpy="0 1.57079632679 4.6585028857e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_5_part_3_material">
+        <color rgba="0.501961 0.501961 0.501961 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_ball_link_5__rz" />
+  <joint name="ah_passive_ball9_rz" type="continuous">
+    <origin xyz="-0.005 -6.03684e-16 -0.0069" rpy="0.0589622293016 0.814217959966 0.123409747867" />
+    <parent link="ah_rotule_ball_6" />
+    <child link="ah_ball_link_5__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_ball_link_5__ry" />
+  <joint name="ah_passive_ball9_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_5__rz" />
+    <child link="ah_ball_link_5__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball9_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_5__ry" />
+    <child link="ah_ball_link_5" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_custom_servo_horn_4">
+    <inertial>
+      <origin xyz="-0.005 1.34196e-17 -0.00655938" rpy="0 -0 0" />
+      <mass value="0.000410988" />
+      <inertia ixx="4.63584e-09" ixy="-8.22944e-25" ixz="-2.0357e-26" iyy="4.63584e-09" iyz="-1.90632e-25" izz="1e-09" />
+    </inertial>
+    <visual name="ah_custom_servo_horn_4_part_0">
+      <origin xyz="-0.005 1.25767e-17 -0.0069" rpy="-7.650761751e-32 -6.9389e-17 2.20518e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_4_part_0_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_custom_servo_horn_4_part_1">
+      <origin xyz="0 2.08167e-17 -0.0025" rpy="3.14159265359 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/custom_servo_horn.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_4_part_1_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <visual name="ah_custom_servo_horn_4_part_2">
+      <origin xyz="-0.005 1.25767e-17 -0.0114" rpy="-3.14159265359 4.11234791906e-17 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_custom_servo_horn_4_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_finger4_motor1" type="revolute">
+    <origin xyz="-0.000298971 0.00773341 0.03365" rpy="3.14159265359 1.53614108113e-15 1.91987005048" />
+    <parent link="ah_r_wrist_interface" />
+    <child link="ah_custom_servo_horn_4" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.5707889967" upper="1.57080365689" effort="1" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_ball_link_6">
+    <inertial>
+      <origin xyz="-1.37301e-13 -0.0165 -1.37289e-13" rpy="0 -0 0" />
+      <mass value="0.000463323" />
+      <inertia ixx="6.40121e-08" ixy="6.66024e-19" ixz="-4.97671e-14" iyy="1.59688e-09" iyz="-6.6601e-19" izz="6.40121e-08" />
+    </inertial>
+    <visual name="ah_ball_link_6_part_0">
+      <origin xyz="-3.46945e-18 -0.033 1.38778e-17" rpy="0 -1.57079632679 -3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_6_part_0_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_6_part_1">
+      <origin xyz="-4.33681e-19 0 6.93889e-18" rpy="0 -0 1.142986e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_6_part_1_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_6_part_2">
+      <origin xyz="-7.37257e-18 -0.03325 1.38778e-17" rpy="-4.4409e-16 -7.01918e-17 3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/m2_rod_l18.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_6_part_2_material">
+        <color rgba="0.811765 0.858824 0.898039 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_6_part_3">
+      <origin xyz="-3.03577e-18 -0.033 1.38778e-17" rpy="-4.4409e-16 6.115474572e-33 -3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_6_part_3_material">
+        <color rgba="0.501961 0.501961 0.501961 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_ball_link_6__rz" />
+  <joint name="ah_passive_ball10_rz" type="continuous">
+    <origin xyz="-0.005 2.72785e-16 -0.0069" rpy="3.10089638507 -0.107448581051 -0.0973495541162" />
+    <parent link="ah_custom_servo_horn_4" />
+    <child link="ah_ball_link_6__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_ball_link_6__ry" />
+  <joint name="ah_passive_ball10_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_6__rz" />
+    <child link="ah_ball_link_6__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball10_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_6__ry" />
+    <child link="ah_ball_link_6" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_rotule_ball_7">
+    <inertial>
+      <origin xyz="0.000502397 -0.0141744 -0.00657609" rpy="0 -0 0" />
+      <mass value="0.00277119" />
+      <inertia ixx="8.0038e-07" ixy="8.94343e-08" ixz="-6.60789e-09" iyy="1.05616e-07" iyz="8.02893e-08" izz="7.62947e-07" />
+    </inertial>
+    <visual name="ah_rotule_ball_7_part_0">
+      <origin xyz="6.93889e-18 6.93889e-18 3.03577e-18" rpy="2.99927556167 -0.0390520751468 0.505417275901" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_7_part_0_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_7_part_1">
+      <origin xyz="-0.0105427 -0.00307081 -0.00890361" rpy="1.83960764182 1.4232543779 -0.799351958036" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/link.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_7_part_1_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_rotule_ball_7_part_1_collision">
+      <origin xyz="-0.0105427 -0.00307081 -0.00890361" rpy="1.83960764182 1.4232543779 -0.799351958036" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/link.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_rotule_ball_7_part_2">
+      <origin xyz="0.00211128 -0.00217107 -0.0203762" rpy="-3.1021421829 -0.142207848003 -1.07097345582" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_7_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_7_part_3">
+      <origin xyz="-0.000461201 0.000474262 0.00445111" rpy="0.0394504706862 -0.142207848003 -1.07097345582" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_7_part_3_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_7_part_4">
+      <origin xyz="0.00165007 -0.0016968 -0.0159251" rpy="-0.142317091917 -0.0390520751468 0.505417275901" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_7_part_4_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_rotule_ball_7__rz" />
+  <joint name="ah_passive_ball11_rz" type="continuous">
+    <origin xyz="-3.46945e-18 -0.033 1.38778e-17" rpy="0 -1.57079632679 2.18103200789e-16" />
+    <parent link="ah_ball_link_6" />
+    <child link="ah_rotule_ball_7__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_rotule_ball_7__ry" />
+  <joint name="ah_passive_ball11_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_rotule_ball_7__rz" />
+    <child link="ah_rotule_ball_7__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball11_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_rotule_ball_7__ry" />
+    <child link="ah_rotule_ball_7" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4">
+    <inertial>
+      <origin xyz="-0.00530871 -0.00868246 0.00225" rpy="0 -0 0" />
+      <mass value="0.00201325" />
+      <inertia ixx="9.34485e-08" ixy="-4.54527e-08" ixz="2.07493e-23" iyy="4.69012e-08" iyz="-3.80521e-22" izz="1.16807e-07" />
+    </inertial>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4_part_0">
+      <origin xyz="-6.93889e-18 5.20417e-18 0.00225" rpy="-5.38296218748e-14 1.42733471082e-16 1.02201471699" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4_part_0_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4_part_1">
+      <origin xyz="-0.0103286 -0.0168926 0.00225" rpy="0 1.57079632679 -2.11957844028" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/plain_washer_large_grade_a_m2_5__9a369f0dc77bf9c598cdf3fb468977e5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4_part_1_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4_part_2">
+      <origin xyz="-0.00312989 -0.00511896 0.00225" rpy="0 1.57079632679 -2.11957844028" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/gimbal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4_part_2_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4_part_2_collision">
+      <origin xyz="-0.00312989 -0.00511896 0.00225" rpy="0 1.57079632679 -2.11957844028" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/gimbal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4_part_3">
+      <origin xyz="-0.0113198 -0.0185136 0.00225" rpy="0 1.57079632679 1.02201421331" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4_part_3_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_passive2__4" type="continuous">
+    <origin xyz="-0.00510212 -0.000368231 -0.0105487" rpy="0.0394504706862 -0.142207848003 -1.07097345582" />
+    <parent link="ah_rotule_ball_7" />
+    <child link="ah_std00333_plast_tcb_torx_2_5x8__configuration_copy_of_default_4" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4">
+    <inertial>
+      <origin xyz="0.0145711 -0.0133923 0.00225" rpy="0 -0 0" />
+      <mass value="0.00540375" />
+      <inertia ixx="3.6021e-07" ixy="3.36412e-07" ixz="9.8633e-21" iyy="5.51033e-07" iyz="-8.79128e-21" izz="7.69492e-07" />
+    </inertial>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_0">
+      <origin xyz="-0.0449404 0.0207563 0.00225" rpy="0 -1.57079632679 -2.11104872767" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal_shell.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_0_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_0_collision">
+      <origin xyz="-0.0449404 0.0207563 0.00225" rpy="0 -1.57079632679 -2.11104872767" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal_shell.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_1">
+      <origin xyz="0.0194851 -0.0165557 0.01185" rpy="-3.14159265359 4.78517315991e-14 1.03054276674" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_1_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_2">
+      <origin xyz="9.71445e-17 6.28837e-17 0.00225" rpy="3.14159265359 -4.79065394791e-14 -2.11104988685" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_3">
+      <origin xyz="-0.0449404 0.0207563 0.00225" rpy="0 -1.57079632679 -2.11104872767" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_3_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_3_collision">
+      <origin xyz="-0.0449404 0.0207563 0.00225" rpy="0 -1.57079632679 -2.11104872767" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/distal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_4">
+      <origin xyz="0.0194851 -0.0165557 -0.00735" rpy="2.36962911405e-14 4.52714445503e-14 1.03054276674" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4_part_4_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_passive4__4" type="continuous">
+    <origin xyz="0.00796529 -0.0482013 -0.000256421" rpy="-3.1021421829 -0.142207848003 -1.07097345582" />
+    <parent link="ah_rotule_ball_7" />
+    <child link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_site_tip4" />
+  <joint name="ah_site_tip4_fixed" type="fixed">
+    <origin xyz="0.0272563 -0.0277177 0.00225" rpy="1.57079632679 -0 0.98944016314" />
+    <parent link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4" />
+    <child link="ah_site_tip4" />
+  </joint>
+  <link name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4">
+    <inertial>
+      <origin xyz="-0.0249171 -0.00392936 0.0052354" rpy="0 -0 0" />
+      <mass value="0.0101851" />
+      <inertia ixx="4.96149e-07" ixy="2.45138e-08" ixz="1.19032e-10" iyy="2.52849e-06" iyz="3.03943e-10" izz="2.3577e-06" />
+    </inertial>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_0">
+      <origin xyz="-0.022 -0.004 0.01685" rpy="3.14159265359 -6.04486166874e-15 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_0_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_1">
+      <origin xyz="-0.052 4.33681e-18 0.00515" rpy="2.45754885753e-17 -5.39291790351e-17 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_1_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_2">
+      <origin xyz="0 -2.68882e-17 0.00515" rpy="2.83919689665e-15 6.410684663e-16 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_2_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_3">
+      <origin xyz="-0.052 3.1225e-17 0.00515" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal_shell.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_3_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_3_collision">
+      <origin xyz="-0.052 3.1225e-17 0.00515" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal_shell.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_4">
+      <origin xyz="-0.052 8.67362e-18 0.00525" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_4_material">
+        <color rgba="0.8 0.8 0.8 1" />
+      </material>
+    </visual>
+    <collision name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_4_collision">
+      <origin xyz="-0.052 8.67362e-18 0.00525" rpy="0 1.57079632679 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/proximal.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_5">
+      <origin xyz="-0.022 -0.004 -0.00655" rpy="-6.15895755522e-15 -4.58886420301e-15 -1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/std00447_thermoplastique_m2_5x6__configuration_default.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4_part_5_material">
+        <color rgba="0.901961 0.901961 0.901961 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_passive_5__4" type="continuous">
+    <origin xyz="-0.00034635 -0.00599 0.00655" rpy="3.14159265359 4.37088824416e-14 0.00396308273914" />
+    <parent link="ah_parallel_pin_2_x_10__fee063fca0c8b40e46bbc4ffff61d999_4" />
+    <child link="ah_parallel_pin_2_x_16__da4b7ddbe9d803fe3fbc70f2e822b99b_4" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_rotule_ball_8">
+    <inertial>
+      <origin xyz="-0.005 1.88698e-17 -0.00655938" rpy="0 -0 0" />
+      <mass value="0.000410988" />
+      <inertia ixx="4.63584e-09" ixy="-4.00135e-25" ixz="1.5509e-24" iyy="4.63584e-09" iyz="-3.69519e-24" izz="1e-09" />
+    </inertial>
+    <visual name="ah_rotule_ball_8_part_0">
+      <origin xyz="-0.005 1.51788e-17 -0.0114" rpy="3.14159265359 7.46604120734e-16 1.57079632679" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/ph_pan_head_screw_m2x0_40_x_10__2803432263e518bbd16bccbbef8784ed.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_8_part_0_material">
+        <color rgba="0.603922 0.647059 0.686275 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_8_part_1">
+      <origin xyz="-0.005 1.47451e-17 -0.0069" rpy="-4.61738e-16 -3.33066e-16 1.237992e-15" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_8_part_1_material">
+        <color rgba="0.960784 0.835294 0.470588 1" />
+      </material>
+    </visual>
+    <visual name="ah_rotule_ball_8_part_2">
+      <origin xyz="0 2.1684e-17 -0.0025" rpy="3.14159265359 -0 0" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/custom_servo_horn.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_rotule_ball_8_part_2_material">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+  </link>
+  <joint name="ah_finger4_motor2" type="revolute">
+    <origin xyz="-0.00443741 0.0191037 0.03365" rpy="-3.14159265359 1.74419339751e-15 -1.22172981233" />
+    <parent link="ah_r_wrist_interface" />
+    <child link="ah_rotule_ball_8" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.57079632679" upper="1.57079632679" effort="1" velocity="10" />
+    <dynamics damping=".001" friction=".1" />
+  </joint>
+  <link name="ah_ball_link_7">
+    <inertial>
+      <origin xyz="-1.37306e-13 -0.0165 -1.37298e-13" rpy="0 -0 0" />
+      <mass value="0.000463323" />
+      <inertia ixx="6.40121e-08" ixy="6.66017e-19" ixz="-4.97671e-14" iyy="1.59688e-09" iyz="-6.66019e-19" izz="6.40121e-08" />
+    </inertial>
+    <visual name="ah_ball_link_7_part_0">
+      <origin xyz="-1.04083e-17 -0.033 0" rpy="0 -1.57079632679 3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_7_part_0_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_7_part_1">
+      <origin xyz="-3.46945e-18 8.67362e-19 0" rpy="-0 -0 2.34638e-16" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/rotule_lever.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_7_part_1_material">
+        <color rgba="0.196078 0.196078 0.196078 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_7_part_2">
+      <origin xyz="-1.73472e-17 -0.03325 0" rpy="-1.665334e-16 2.24247215104e-33 -3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/m2_rod_l18.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_7_part_2_material">
+        <color rgba="0.811765 0.858824 0.898039 1" />
+      </material>
+    </visual>
+    <visual name="ah_ball_link_7_part_3">
+      <origin xyz="-1.04083e-17 -0.033 0" rpy="2.77556e-16 -7.31096e-18 3.14159265359" />
+      <geometry>
+        <mesh filename="package://amazing_piper_description/meshes/amazing_hand/spacer.stl" scale="1 1 1" />
+      </geometry>
+      <material name="ah_ball_link_7_part_3_material">
+        <color rgba="0.501961 0.501961 0.501961 1" />
+      </material>
+    </visual>
+  </link>
+  <link name="ah_ball_link_7__rz" />
+  <joint name="ah_passive_ball12_rz" type="continuous">
+    <origin xyz="-0.005 1.56125e-17 -0.0069" rpy="3.10113114488 0.00190989971611 -3.06116030877" />
+    <parent link="ah_rotule_ball_8" />
+    <child link="ah_ball_link_7__rz" />
+    <axis xyz="0 0 1" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <link name="ah_ball_link_7__ry" />
+  <joint name="ah_passive_ball12_ry" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_7__rz" />
+    <child link="ah_ball_link_7__ry" />
+    <axis xyz="0 1 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="ah_passive_ball12_rx" type="continuous">
+    <origin xyz="0 0 0" rpy="0 -0 0" />
+    <parent link="ah_ball_link_7__ry" />
+    <child link="ah_ball_link_7" />
+    <axis xyz="1 0 0" />
+    <limit effort="0" velocity="10" />
+  </joint>
+  <joint name="amazing_hand_mount" type="fixed">
+    <origin xyz="0 0 0.0488" rpy="0 -0 -0.523598775598" />
+    <parent link="adapter_open_frame" />
+    <child link="ah_r_wrist_interface" />
+  </joint>
+  <link name="hand_mount_frame" />
+  <joint name="hand_mount_frame_fixed" type="fixed">
+    <origin xyz="0 0 0.05" rpy="0 -0 0" />
+    <parent link="adapter_open_frame" />
+    <child link="hand_mount_frame" />
+  </joint>
+</robot>

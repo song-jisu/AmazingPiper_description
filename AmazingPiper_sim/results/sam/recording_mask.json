@@ -1,0 +1,58 @@
+{
+  "sam": {
+    "checkpoint": "sam_vit_b_01ec64.pth",
+    "device": "cuda",
+    "prompt_xy": [
+      806,
+      588
+    ],
+    "sam_score": 0.9874839186668396,
+    "pixels": 1751
+  },
+  "cube_fit": {
+    "center_m": [
+      0.2924746174984481,
+      0.06361422672184863,
+      -0.00019151568233451328
+    ],
+    "side_mm": 29.616968635330974,
+    "yaw_mod90_deg": 5.176963146252909,
+    "silhouette_iou": 0.9564258135686707,
+    "median_depth_error_mm": 9.63869081054125,
+    "depth_inliers_5mm": 0.2514450867052023,
+    "mode": "silhouette_only",
+    "faces": {
+      "x": {
+        "interior": 204,
+        "valid": 175,
+        "coverage": 0.8578431372549019,
+        "bias_mm": -3.771835583990857,
+        "mad_sigma_mm": 6.441519214506285,
+        "confidence": 0.10607010711683537
+      },
+      "y": {
+        "interior": 709,
+        "valid": 682,
+        "coverage": 0.9619181946403385,
+        "bias_mm": -9.814799446418053,
+        "mad_sigma_mm": 3.459615261023013,
+        "confidence": 0.00707199226184038
+      },
+      "top": {
+        "interior": 498,
+        "valid": 11,
+        "coverage": 0.02208835341365462,
+        "confidence": 0.0
+      }
+    },
+    "depth_support": 0.013355435447185225,
+    "temporal": false,
+    "delta_xy_mm": [
+      0.0,
+      0.0
+    ],
+    "valid_pixels": 1038,
+    "motion_allowed": false
+  },
+  "motion_allowed": false
+}

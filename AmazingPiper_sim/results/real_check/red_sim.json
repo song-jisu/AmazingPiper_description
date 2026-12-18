@@ -1,0 +1,86 @@
+{
+  "apertures_mm": {
+    "-12": 96.59333081643801,
+    "-24": 124.9496885691771
+  },
+  "candidates": [
+    {
+      "yaw_deg": 0.0,
+      "width_mm": 28.6,
+      "offset_mm": 70.0,
+      "opening_deg": -12,
+      "passed": false,
+      "final_mm": 7.606035701442082e-08,
+      "min_hold_mm": 7.606010537109659e-08,
+      "max_loop_mm": 0.18190004367576681,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "collision",
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    {
+      "yaw_deg": 0.0,
+      "width_mm": 28.6,
+      "offset_mm": 77.0,
+      "opening_deg": -12,
+      "passed": false,
+      "final_mm": 7.606038021634731e-08,
+      "min_hold_mm": 7.606036796486276e-08,
+      "max_loop_mm": 0.03729426842633743,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    {
+      "yaw_deg": 0.0,
+      "width_mm": 28.6,
+      "offset_mm": 83.0,
+      "opening_deg": -12,
+      "passed": false,
+      "final_mm": 7.606036211017103e-08,
+      "min_hold_mm": 7.606035668916017e-08,
+      "max_loop_mm": 0.03554611013271398,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    {
+      "yaw_deg": 89.99999999999997,
+      "width_mm": 33.5,
+      "offset_mm": 70.0,
+      "opening_deg": -12,
+      "reject": "arm_ik"
+    }
+  ],
+  "estimated_extents_mm": [
+    28.6,
+    33.5,
+    29.2
+  ],
+  "assumed_simulation_xy_m": [
+    0.43,
+    0.13
+  ],
+  "assumed_yaw_deg": 0,
+  "assumed_mass_g": 65,
+  "selected": null,
+  "simulation_only": true
+}

@@ -1,0 +1,58 @@
+{
+  "urdf": "AmazingPiper.urdf",
+  "estimated_center_m": [
+    0.4302870035171509,
+    0.1298549324274063,
+    0.014940051173933874
+  ],
+  "estimated_shape": [
+    "box",
+    [
+      0.07085468620061874,
+      0.07254112511873245,
+      0.029940051173933873
+    ],
+    -1.4222401411842056
+  ],
+  "surface_trials": [
+    {
+      "reject": "width"
+    }
+  ],
+  "selected": null,
+  "mode": "reject",
+  "execution": null,
+  "pinch": {
+    "apertures_mm": {
+      "-12": 96.58470902432994,
+      "-24": 125.04392672005596
+    },
+    "candidates": [
+      {
+        "yaw_deg": 98.51164245605469,
+        "width_mm": 141.7093724012375,
+        "reject": "aperture"
+      },
+      {
+        "yaw_deg": 8.511642456054682,
+        "width_mm": 145.0822502374649,
+        "reject": "aperture"
+      }
+    ]
+  },
+  "validation_scene": {
+    "xy": [
+      0.43,
+      0.13
+    ],
+    "spec": [
+      "box",
+      [
+        0.072,
+        0.07,
+        0.03
+      ],
+      0.15
+    ]
+  }
+}

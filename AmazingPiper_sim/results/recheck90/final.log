@@ -1,0 +1,5 @@
+block 1 {'passed': True, 'final_mm': 60.093532286149404, 'min_hold_mm': 60.093532286149404, 'max_loop_mm': 0.11484673774546218, 'dual_fraction': 1.0, 'mean_normal_N': [1.6806490133559617, 1.611947722747363], 'forbidden_contacts': [], 'hold_s': 0.65}
+cylinder 2 {'passed': True, 'final_mm': 60.54852145739254, 'min_hold_mm': 60.54852145739254, 'max_loop_mm': 0.1307462787074478, 'dual_fraction': 1.0, 'mean_normal_N': [2.050606670505183, 1.9463090028801988], 'forbidden_contacts': [], 'hold_s': 0.65}
+sphere 0 {'passed': True, 'final_mm': 56.72893370954278, 'min_hold_mm': 56.72893370954278, 'max_loop_mm': 0.12823884894382193, 'dual_fraction': 1.0, 'mean_normal_N': [1.818013408385197, 1.7564500883586218], 'forbidden_contacts': [], 'hold_s': 0.65}
+wide None rejected
+cube 0 {'passed': True, 'final_mm': 73.36079180661757, 'min_hold_mm': 73.36079180661757, 'max_loop_mm': 0.1572351538880301, 'dual_fraction': 1.0, 'mean_normal_N': [2.481566346586176, 2.6108410373948168], 'forbidden_contacts': [], 'hold_s': 0.65}

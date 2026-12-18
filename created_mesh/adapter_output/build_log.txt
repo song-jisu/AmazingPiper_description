@@ -1,0 +1,10 @@
+Building real BRep geometry with OpenCascade 7.8.1; all dimensions in mm
+Original hand aligned: rear face z=6, hand mating face z=50
+Applied OpenCascade topology healing; result validated
+Hand housing: original interface retained; 10 x 5 cable exit; tray supports
+Piper interface: smooth analytic surfaces, nominal OD57, PCD51, slotted D-flat boss
+01_Hand_housing: valid one solid, 39419.18 mm3
+02_Piper_flange: valid one solid, 21641.1 mm3
+03_Board_tray: valid one solid, 1306.25 mm3
+All three parts and 48 x 12 x 15 board envelope: zero volume interference
+SUCCESS: actual STEP and STL exported; every STEP reopened and validated

@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "covers": [
+    {
+      "name": "r_palm_shell",
+      "units_source": "mm",
+      "urdf_scale": 0.001,
+      "triangles": 89102,
+      "bounds_in_hand_m": [
+        [
+          -0.030500000000470893,
+          -0.05803421783451491,
+          0.00469999999978217
+        ],
+        [
+          0.035984992980554215,
+          0.04523828887939206,
+          0.10760692520149925
+        ]
+      ],
+      "visual_and_collision": true,
+      "shares_source_plate_cad_frame": true,
+      "sha256": "f332d0093256c56826542ec3ab649bacfc313d6cc77b60bcbc24f5e5367fb3f5"
+    },
+    {
+      "name": "r_top_shell",
+      "units_source": "mm",
+      "urdf_scale": 0.001,
+      "triangles": 32292,
+      "bounds_in_hand_m": [
+        [
+          -0.04161544227628159,
+          -0.05690234375008325,
+          0.0047000000000084335
+        ],
+        [
+          -0.013223358869783685,
+          0.0433337135314109,
+          0.10958717651378187
+        ]
+      ],
+      "visual_and_collision": true,
+      "shares_source_plate_cad_frame": true,
+      "sha256": "0e2d15becb4245e1e16376435790c1c6840b068d043ddd0d9c38543e461fdaf3"
+    }
+  ],
+  "all_joint_transforms_unchanged": true
+}

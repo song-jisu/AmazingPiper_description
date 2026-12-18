@@ -1,0 +1,163 @@
+{
+  "sam": {
+    "checkpoint": "sam_vit_b_01ec64.pth",
+    "device": "cuda",
+    "prompt_xy": [
+      [
+        742,
+        589
+      ],
+      [
+        741,
+        611
+      ]
+    ],
+    "sam_score": 0.9868670701980591,
+    "pixels": 1326
+  },
+  "motion_allowed": false,
+  "frame": "marker_rectangle",
+  "config": {
+    "crop": [
+      350,
+      425,
+      981,
+      720
+    ],
+    "click": [
+      [
+        742,
+        589
+      ],
+      [
+        741,
+        611
+      ]
+    ],
+    "pixels": [
+      [
+        606,
+        499
+      ],
+      [
+        863,
+        552
+      ]
+    ],
+    "world_mm": [
+      [
+        -160,
+        -150
+      ],
+      [
+        -160,
+        150
+      ]
+    ],
+    "truth_mm": [
+      -50,
+      50
+    ],
+    "note": "Provisional. Manual black inner corners. 300 mm edge is across image. Assume +X toward camera and +Y toward image right. Two corners only. No robot calibration."
+  },
+  "plane_distances_mm": [
+    301.3045028289508,
+    301.3045028289508
+  ],
+  "plane_residuals_mm": [
+    [
+      -2.7755575615628914e-14,
+      -0.6522514144753633
+    ],
+    [
+      -2.7755575615628914e-14,
+      0.6522514144754188
+    ]
+  ],
+  "depth_plane": {
+    "T_marker_cam": [
+      [
+        -0.3028777183428475,
+        0.4963072179061773,
+        -0.8135995533342314,
+        0.6322764011442841
+      ],
+      [
+        0.953028799052007,
+        0.15870851275400705,
+        -0.2579684402342666,
+        0.14780023611437915
+      ],
+      [
+        0.0010935762067354519,
+        -0.8535166978059898,
+        -0.5210643440664873,
+        0.6763493119880817
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "fit": {
+      "center_m": [
+        -0.03474316333325583,
+        0.04180579586282365,
+        -0.0005288741555847919
+      ],
+      "side_mm": 28.942251688830414,
+      "yaw_mod90_deg": 1.9833580041863783,
+      "silhouette_iou": 0.9541420118343196,
+      "median_depth_error_mm": 14.067883214025635,
+      "depth_inliers_5mm": 0.193815987933635,
+      "mode": "silhouette_only",
+      "faces": {
+        "x": {
+          "interior": 501,
+          "valid": 501,
+          "coverage": 1.0,
+          "bias_mm": 7.342167790712395,
+          "mad_sigma_mm": 5.798694983111713,
+          "confidence": 0.008456137033408988
+        },
+        "y": {
+          "interior": 10,
+          "valid": 10,
+          "coverage": 1.0,
+          "confidence": 0.0
+        },
+        "top": {
+          "interior": 507,
+          "valid": 507,
+          "coverage": 1.0,
+          "bias_mm": 19.43380201794387,
+          "mad_sigma_mm": 7.135990941099963,
+          "confidence": 1.1776045718107397e-05
+        }
+      },
+      "depth_support": 0.00319946840793136,
+      "temporal": true,
+      "delta_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "valid_pixels": 1326,
+      "motion_allowed": false
+    },
+    "xy_mm": [
+      -34.743163333255836,
+      41.80579586282365
+    ],
+    "marker_residual_px": [
+      0.5273187496018822,
+      0.6119201979609902
+    ],
+    "delta_mm": [
+      15.256836666744164,
+      -8.19420413717635
+    ],
+    "error_mm": 17.31808437782387
+  }
+}

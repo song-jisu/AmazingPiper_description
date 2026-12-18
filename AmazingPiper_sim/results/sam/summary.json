@@ -1,0 +1,47 @@
+{
+  "recording": {
+    "reason": "cube_inconsistent"
+  },
+  "cube": {
+    "mode": "pinch",
+    "passed": true,
+    "hold_mm": 73.38830529491231,
+    "worst_model_mm": 72.62440048933945
+  },
+  "blue": {
+    "mode": "pinch",
+    "passed": true,
+    "hold_mm": 73.35873825026216,
+    "worst_model_mm": 72.62981104927084
+  },
+  "block": {
+    "mode": "four",
+    "passed": true,
+    "hold_mm": 58.56041353587334,
+    "worst_model_mm": 58.70845789793162
+  },
+  "chamfer": {
+    "mode": "four",
+    "passed": true,
+    "hold_mm": 58.921401137091074,
+    "worst_model_mm": 58.46496865683062
+  },
+  "taper": {
+    "mode": "four",
+    "passed": true,
+    "hold_mm": 58.068470711909455,
+    "worst_model_mm": 59.23251978195421
+  },
+  "cylinder": {
+    "mode": "pinch",
+    "passed": true,
+    "hold_mm": 59.58726768345152,
+    "worst_model_mm": 59.61142520114022
+  },
+  "sphere": {
+    "mode": "pinch",
+    "passed": true,
+    "hold_mm": 55.981004673346085,
+    "worst_model_mm": 52.84582804828786
+  }
+}

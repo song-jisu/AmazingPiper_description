@@ -1,0 +1,57 @@
+{
+  "repository": "https://github.com/agilexrobotics/open_piper_description",
+  "commit": "1b9077c4fca0141783dfdd621242eb4a0efcb6aa",
+  "configuration": "open_piper600_d435",
+  "gripper_path": "meshes/stl_exports/open_piper600_d435/part_12_gripper.stl",
+  "gripper_git_blob_sha": "05e7365097af0a2a68f29ec468e18b762e67ea0c",
+  "arm_path": "meshes/stl_exports/open_piper600_d435/part_05_arm.stl",
+  "arm_git_blob_sha": "3d84aab4ab0efdd0dcdbde0ec2afe2b3792ff1b5",
+  "local_source_hashes": {
+    "supplied_gripper": {
+      "path": "AmazingHand\\cad\\stl\\piper_gripper.stl",
+      "sha256": "d63c3d56a73adbe0e0060e4d3a9de61a435bc0f986c1b246f147e546df0bef41"
+    },
+    "paired_arm_export": {
+      "path": "created_mesh\\open_piper600_d435_part05_arm.stl",
+      "sha256": "a49c5a52fcc1c5d16596713c0abeb66f92ce880b127c7a1934449feb6243cc6e"
+    },
+    "supplied_arm_urdf": {
+      "path": "piper\\urdf\\piper_no_gripper.urdf",
+      "sha256": "7ad03db3decc211a0b6681188540821ec96a36c07c65a9275e50935de7ea32e4"
+    },
+    "right_hand_mjcf": {
+      "path": "AmazingHand\\Demo\\AHSimulation\\AHSimulation\\AH_Right\\mjcf\\robot.xml",
+      "sha256": "41b88014c323df8865a25e48c565f90236dbcb9da3a19f149bbdb59574d24b6f"
+    },
+    "right_wrist_cad": {
+      "path": "AmazingHand\\cad\\step\\Amazing Hand Parts - R-Wrist_Interface.step",
+      "sha256": "7bad15d198241efb46f9eac0b94c095597adb896f9b6d16bd6a29ed97785a306"
+    },
+    "final_adapter": {
+      "path": "AmazingPiper\\cad\\Piper_AmazingHand_50mm_aligned.step",
+      "sha256": "fc65ad21711e4c7c17c4cf8ac6bcfe2e63956d2346610ca99c37e71cb7e8b854"
+    }
+  },
+  "alignment": "Actual receiver component extracted; six lower bolt axes and four radial axes matched. No visual-only correction from source repository applied.",
+  "date_local": "2026-12-17",
+  "timezone": "Asia/Seoul",
+  "hand_orientation_revision": {
+    "date_local": "2026-12-18",
+    "hand_mount_yaw_deg": -30,
+    "previous_hand_mount_yaw_deg": 90,
+    "piper_adapter_mount_changed": false
+  },
+  "hand_cover_revision": {
+    "date_local": "2026-12-18",
+    "source": "AmazingHand/cad/stl",
+    "covers": [
+      "Amazing Hand Parts - R-Palm_Shell.stl",
+      "Amazing Hand Parts - R-Top_Shell.stl"
+    ],
+    "reason": "Original MJCF omitted exterior covers",
+    "parent_link": "ah_r_wrist_interface",
+    "source_units": "mm",
+    "geometry_scale": 0.001,
+    "joint_transforms_changed": false
+  }
+}

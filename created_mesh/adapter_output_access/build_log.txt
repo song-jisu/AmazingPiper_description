@@ -1,0 +1,2 @@
+Restoring source four radial D-boss screw holes; relocating board supports to detachable flange
+SUCCESS: four radial screw holes restored; all nine Hand driver paths clear with lower flange removed

@@ -1,0 +1,32 @@
+{
+  "source": "color silhouette and assumed height, no depth confirmation",
+  "assumed_height_mm": 30,
+  "assumed_table_mm": -15,
+  "motion_allowed": false,
+  "objects": [
+    {
+      "xy_m": [
+        0.11672140657901764,
+        0.5593699812889099
+      ],
+      "size_m": [
+        0.028550593182444572,
+        0.02624417655169964
+      ],
+      "yaw_deg": -1.3491188287734985,
+      "depth_consistent_fraction": 0.0
+    },
+    {
+      "xy_m": [
+        0.29258543252944946,
+        0.0628296360373497
+      ],
+      "size_m": [
+        0.031436625868082047,
+        0.032357603311538696
+      ],
+      "yaw_deg": -81.31851196289062,
+      "depth_consistent_fraction": 0.016051364365971106
+    }
+  ]
+}

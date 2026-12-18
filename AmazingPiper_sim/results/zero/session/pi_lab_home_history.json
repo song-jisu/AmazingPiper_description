@@ -1,0 +1,257 @@
+[
+  {
+    "path": "runs/show100-robot-20261027-224941-835943/events.jsonl",
+    "command": "home",
+    "success": true,
+    "hardware_commands_sent": true,
+    "start_deg": [
+      7.707,
+      -2.225,
+      2.367,
+      -9.632,
+      23.412,
+      5.456
+    ],
+    "last_deg": [
+      0.0,
+      29.953,
+      -25.694,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "path": "runs/show100-robot-20261027-230842-661301/events.jsonl",
+    "command": "home",
+    "success": true,
+    "hardware_commands_sent": true,
+    "start_deg": [
+      11.71,
+      -2.011,
+      1.786,
+      8.413,
+      25.994,
+      25.231
+    ],
+    "last_deg": [
+      0.0,
+      29.913,
+      -25.704,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "path": "runs/show100-robot-20261027-231225-649421/events.jsonl",
+    "command": "home",
+    "success": true,
+    "hardware_commands_sent": true,
+    "start_deg": [
+      2.461,
+      -1.996,
+      2.34,
+      -0.605,
+      22.976,
+      -1.819
+    ],
+    "last_deg": [
+      0.089,
+      29.907,
+      -25.782,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "path": "runs/show100-robot-20261027-234633-459957/events.jsonl",
+    "command": "home",
+    "success": true,
+    "hardware_commands_sent": true,
+    "start_deg": [
+      1.159,
+      -1.987,
+      2.449,
+      30.567,
+      25.007,
+      -9.989
+    ],
+    "last_deg": [
+      0.0,
+      29.909,
+      -25.702,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "path": "runs/show100-robot-20261027-235002-308186/events.jsonl",
+    "command": "home",
+    "success": true,
+    "hardware_commands_sent": true,
+    "start_deg": [
+      15.801,
+      -2.366,
+      2.43,
+      8.338,
+      22.743,
+      -58.827
+    ],
+    "last_deg": [
+      0.0,
+      29.947,
+      -25.684,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "path": "runs/show100-robot-20261028-153552-541027/events.jsonl",
+    "command": "home",
+    "success": true,
+    "hardware_commands_sent": true,
+    "start_deg": [
+      3.974,
+      -2.132,
+      2.438,
+      21.822,
+      24.394,
+      -19.681
+    ],
+    "last_deg": [
+      0.0,
+      29.879,
+      -25.679,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "path": "runs/show100-vibration-trial-home-j20-1/events.jsonl",
+    "command": "home",
+    "success": true,
+    "hardware_commands_sent": true,
+    "start_deg": [
+      5.364,
+      -2.248,
+      2.289,
+      -1.943,
+      23.017,
+      -12.058
+    ],
+    "last_deg": [
+      0.0,
+      29.943,
+      -25.706,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "boundary_deg": [
+      5.364,
+      0.0,
+      0.0,
+      -1.943,
+      23.017,
+      -12.058
+    ],
+    "speed_percent": [
+      1
+    ],
+    "settled_deg": [
+      5.364,
+      0.0,
+      -0.014,
+      -1.943,
+      23.027,
+      -12.058
+    ]
+  },
+  {
+    "path": "runs/showonce-robot/1e829433340648dfbf44d269f4ab6d88/motion/events.jsonl",
+    "command": null,
+    "success": true,
+    "hardware_commands_sent": true,
+    "start_deg": [
+      7.715,
+      -2.269,
+      1.812,
+      -1.959,
+      24.071,
+      0.0
+    ],
+    "last_deg": [
+      0.0,
+      29.948,
+      -25.728,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "boundary_deg": [
+      7.715,
+      0.0,
+      0.0,
+      -1.959,
+      24.071,
+      0.0
+    ],
+    "speed_percent": [
+      1
+    ],
+    "settled_deg": [
+      7.715,
+      -0.008,
+      0.0,
+      -1.959,
+      24.095,
+      0.0
+    ]
+  },
+  {
+    "path": "runs/showonce-robot/ebf60723a273494cb943fd32d85d037c/motion/events.jsonl",
+    "command": "home",
+    "success": true,
+    "hardware_commands_sent": true,
+    "start_deg": [
+      31.135,
+      -2.05,
+      2.43,
+      0.866,
+      22.498,
+      7.641
+    ],
+    "last_deg": [
+      0.0,
+      29.937,
+      -25.719,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "boundary_deg": [
+      31.135,
+      0.0,
+      0.0,
+      0.866,
+      22.498,
+      7.641
+    ],
+    "speed_percent": [
+      1
+    ],
+    "settled_deg": [
+      31.135,
+      0.0,
+      0.053,
+      0.866,
+      22.531,
+      7.641
+    ]
+  }
+]

@@ -1,0 +1,152 @@
+{
+  "initial_q_rad": [
+    0.08838347332099285,
+    0.08197811496617366,
+    -0.12508774749043358,
+    -0.07829547024446562,
+    0.847688964401126,
+    -0.7572809091478196
+  ],
+  "estimated_center_m": [
+    0.2973201338772602,
+    0.06888693411153202,
+    -0.001334894422956756
+  ],
+  "assumed_mass_g": 65,
+  "assumed_neutral_hand": true,
+  "other_objects_included": false,
+  "trials": [
+    {
+      "simulated_size": 0.03,
+      "assumed_yaw": 0,
+      "offset": 0.077,
+      "passed": true,
+      "final_mm": 60.51245758066246,
+      "min_hold_mm": 60.51245758066246,
+      "max_loop_mm": 0.12326090968273583,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        1.7592422465377977,
+        1.6494330854350725
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_size": 0.03,
+      "assumed_yaw": 0,
+      "offset": 0.083,
+      "passed": true,
+      "final_mm": 61.39174085903382,
+      "min_hold_mm": 61.39174085903382,
+      "max_loop_mm": 0.11925591835950912,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        1.7998481761733987,
+        1.6792815966357186
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_size": 0.03,
+      "assumed_yaw": 0.23,
+      "offset": 0.077,
+      "passed": true,
+      "final_mm": 60.370722972118976,
+      "min_hold_mm": 60.370722972118976,
+      "max_loop_mm": 0.10881442393008155,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        1.7130645038714116,
+        1.5975025372188132
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_size": 0.03,
+      "assumed_yaw": 0.23,
+      "offset": 0.083,
+      "passed": true,
+      "final_mm": 61.439197961533196,
+      "min_hold_mm": 61.439197961533196,
+      "max_loop_mm": 0.10810071876603168,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        1.769238425365684,
+        1.636724021917954
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_size": 0.026,
+      "assumed_yaw": 0,
+      "offset": 0.077,
+      "passed": true,
+      "final_mm": 59.19720570954303,
+      "min_hold_mm": 59.19720570954303,
+      "max_loop_mm": 0.08693719884850837,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        0.9877839644177281,
+        0.7973488514082762
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_size": 0.026,
+      "assumed_yaw": 0,
+      "offset": 0.083,
+      "passed": false,
+      "final_mm": 7.60603650375169e-08,
+      "min_hold_mm": 7.60603650375169e-08,
+      "max_loop_mm": 0.007417900727741876,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_size": 0.026,
+      "assumed_yaw": 0.23,
+      "offset": 0.077,
+      "passed": true,
+      "final_mm": 55.785242962108754,
+      "min_hold_mm": 55.785242962108754,
+      "max_loop_mm": 0.07082717022932797,
+      "dual_fraction": 0.9707692307692307,
+      "mean_normal_N": [
+        0.912672004111408,
+        0.6229350309842002
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_size": 0.026,
+      "assumed_yaw": 0.23,
+      "offset": 0.083,
+      "passed": false,
+      "final_mm": 7.606038715524122e-08,
+      "min_hold_mm": 7.606038715524122e-08,
+      "max_loop_mm": 0.004571468843300473,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "table_support"
+      ],
+      "hold_s": 0.65
+    }
+  ]
+}

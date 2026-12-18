@@ -1,0 +1,170 @@
+{
+  "initial_q_rad": [
+    0.08838347332099285,
+    0.08197811496617366,
+    -0.12508774749043358,
+    -0.07829547024446562,
+    0.847688964401126,
+    -0.7572809091478196
+  ],
+  "estimated_center_m": [
+    0.29258543252944946,
+    0.0628296360373497,
+    0.0
+  ],
+  "blocks": [
+    [
+      0.366766447147017,
+      0.23382868561832182
+    ],
+    [
+      0.39415542567817796,
+      0.15340515243062558
+    ],
+    [
+      0.4431688235719818,
+      0.138334585099532
+    ],
+    [
+      0.4434204509373315,
+      0.016959652820342508
+    ]
+  ],
+  "assumed_mass_g": 65,
+  "assumed_neutral_hand": true,
+  "motion_allowed": false,
+  "trials": [
+    {
+      "simulated_width": 0.029,
+      "offset": 0.077,
+      "angle": 18,
+      "passed": false,
+      "final_mm": 7.606037922701283e-08,
+      "min_hold_mm": 7.60130252876667e-08,
+      "max_loop_mm": 0.03787431709789776,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_width": 0.029,
+      "offset": 0.077,
+      "angle": 22,
+      "passed": true,
+      "final_mm": 60.388164661710704,
+      "min_hold_mm": 60.388164661710704,
+      "max_loop_mm": 0.11270720469330636,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        1.5929258122627288,
+        1.4775235645236489
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_width": 0.029,
+      "offset": 0.083,
+      "angle": 18,
+      "passed": false,
+      "final_mm": 7.606037838675615e-08,
+      "min_hold_mm": 7.606037676045289e-08,
+      "max_loop_mm": 0.04003483283335223,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_width": 0.029,
+      "offset": 0.083,
+      "angle": 22,
+      "passed": true,
+      "final_mm": 60.686143411452235,
+      "min_hold_mm": 60.686143411452235,
+      "max_loop_mm": 0.11114816509770126,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        1.5188743773376916,
+        1.2868414641160562
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_width": 0.032,
+      "offset": 0.077,
+      "angle": 18,
+      "passed": true,
+      "final_mm": 59.40043007856272,
+      "min_hold_mm": 59.40043007856272,
+      "max_loop_mm": 0.05997875033826871,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        0.7169528024079954,
+        0.6297000197324056
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_width": 0.032,
+      "offset": 0.077,
+      "angle": 22,
+      "passed": true,
+      "final_mm": 60.38433689852594,
+      "min_hold_mm": 60.38433689852594,
+      "max_loop_mm": 0.13355324039601035,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        2.093834186200037,
+        1.9993189193196674
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_width": 0.032,
+      "offset": 0.083,
+      "angle": 18,
+      "passed": true,
+      "final_mm": 60.441035905466016,
+      "min_hold_mm": 60.441035905466016,
+      "max_loop_mm": 0.0642982990784749,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        0.742753541541199,
+        0.6496195101975575
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    },
+    {
+      "simulated_width": 0.032,
+      "offset": 0.083,
+      "angle": 22,
+      "passed": true,
+      "final_mm": 61.34885316964022,
+      "min_hold_mm": 61.34885316964022,
+      "max_loop_mm": 0.1361990330169258,
+      "dual_fraction": 1.0,
+      "mean_normal_N": [
+        2.1458204122860276,
+        2.0345686919990107
+      ],
+      "forbidden_contacts": [],
+      "hold_s": 0.65
+    }
+  ]
+}

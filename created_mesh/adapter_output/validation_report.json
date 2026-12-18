@@ -1,0 +1,111 @@
+{
+  "status": "GENERATED_AND_REOPENED_IN_OPENCASCADE",
+  "units": "mm",
+  "mating_plane_distance_mm": 50,
+  "overall_height_mm": 56,
+  "board_user_dimensions_mm": [
+    46,
+    10,
+    13
+  ],
+  "board_clearance_mm": [
+    48,
+    12,
+    15
+  ],
+  "cable_hole_mm": [
+    10,
+    5
+  ],
+  "source_stl_interpretation": "Unitless STL scaled by 0.1: nominal OD57 mm. Accepted working interpretation; physical fit not measured.",
+  "hand_interface": "Original STEP mating features retained",
+  "parts": {
+    "01_Hand_housing": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 39419.17563846187,
+      "bounds_mm": [
+        -36.00000009999747,
+        -36.000000100000705,
+        6.0,
+        36.00000010000253,
+        36.00000009999936,
+        50.00000010000001
+      ],
+      "face_count": 124
+    },
+    "02_Piper_flange": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 21641.099540476156,
+      "bounds_mm": [
+        -36.0,
+        -36.0,
+        -6.000000000000005,
+        36.0,
+        36.0,
+        9.0
+      ],
+      "face_count": 99
+    },
+    "03_Board_tray": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1306.252741228715,
+      "bounds_mm": [
+        -24.8,
+        -6.8,
+        20.0,
+        24.8,
+        6.8,
+        22.0
+      ],
+      "face_count": 26
+    }
+  },
+  "overlap_volumes_mm3": {
+    "01_Hand_housing__board": 0.0,
+    "01_Hand_housing__02_Piper_flange": 0.0,
+    "01_Hand_housing__03_Board_tray": 0.0,
+    "02_Piper_flange__board": 0.0,
+    "02_Piper_flange__03_Board_tray": 0.0,
+    "03_Board_tray__board": 0.0
+  },
+  "step_files": {
+    "01_Hand_housing.step": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 39419.04658490373,
+      "roundtrip_volume_error_mm3": 0.12905355814291397,
+      "roundtrip_bounds_error_mm": 6.394884621840902e-14,
+      "size_bytes": 594617
+    },
+    "02_Piper_flange.step": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 21641.099540471376,
+      "roundtrip_volume_error_mm3": 4.780304152518511e-09,
+      "roundtrip_bounds_error_mm": 3.796074565798335e-12,
+      "size_bytes": 411125
+    },
+    "03_Board_tray.step": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 1306.2527412287254,
+      "roundtrip_volume_error_mm3": 1.0459189070388675e-11,
+      "roundtrip_bounds_error_mm": 0.0,
+      "size_bytes": 88239
+    },
+    "Piper_AmazingHand_50mm.step": {
+      "valid": true,
+      "solid_count": 3,
+      "volume_mm3": 62366.39886660384,
+      "roundtrip_volume_error_mm3": 0.12905356285045855,
+      "roundtrip_bounds_error_mm": 3.796074565798335e-12,
+      "size_bytes": 1121884
+    }
+  },
+  "construction": "3 printable parts for board insertion and Piper fastener access",
+  "hardware": "4 x M3 service screws, clearance D3.4 mm, nut pockets A/F5.8 mm; original Piper holes nominal D2.9 on PCD51 reproduced from source",
+  "physical_validation": "CAD topology and clearance only; no load/strength or hardware fit test"
+}

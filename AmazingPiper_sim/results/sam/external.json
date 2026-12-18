@@ -1,0 +1,30 @@
+{
+  "selected": null,
+  "reason": "cube_inconsistent",
+  "sam": {
+    "checkpoint": "sam_vit_b_01ec64.pth",
+    "device": "cuda",
+    "prompt_xy": [
+      806,
+      588
+    ],
+    "sam_score": 0.9874839186668396,
+    "pixels": 1751
+  },
+  "cube_fit": {
+    "center_m": [
+      0.29196868097952566,
+      0.062097614739687834,
+      2.3696397551424206e-05
+    ],
+    "side_mm": 30.047392795102848,
+    "yaw_mod90_deg": 6.34392397567219,
+    "silhouette_iou": 0.9273892151628403,
+    "median_depth_error_mm": 7.892456741074138,
+    "depth_inliers_5mm": 0.2928709055876686,
+    "valid_pixels": 1038,
+    "motion_allowed": false
+  },
+  "motion_allowed": false,
+  "execution": null
+}

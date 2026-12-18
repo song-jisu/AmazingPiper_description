@@ -1,0 +1,78 @@
+[
+  {
+    "angle_deg": 45,
+    "centre_tangent_z_mm": [
+      6.261640901716288e-06,
+      -4.000000049591444
+    ],
+    "radius_mm": 1.6999981679839673,
+    "rms_mm": 1.3156849034522115e-05,
+    "triangles": 72,
+    "expected_tangent_z_mm": [
+      0,
+      -4
+    ],
+    "axis_error_mm": 6.2618372776270216e-06,
+    "step_pilot_axis_tangent_z_mm": [
+      1.492529970921999e-16,
+      -4.0
+    ]
+  },
+  {
+    "angle_deg": 135,
+    "centre_tangent_z_mm": [
+      4.5746505179935616e-06,
+      -4.0000058836096395
+    ],
+    "radius_mm": 1.6999992033449016,
+    "rms_mm": 8.426382388090248e-06,
+    "triangles": 72,
+    "expected_tangent_z_mm": [
+      0,
+      -4
+    ],
+    "axis_error_mm": 7.4528041531695025e-06,
+    "step_pilot_axis_tangent_z_mm": [
+      6.750455437168099e-16,
+      -4.0
+    ]
+  },
+  {
+    "angle_deg": 225,
+    "centre_tangent_z_mm": [
+      -2.201797736829241e-06,
+      -4.000011078999984
+    ],
+    "radius_mm": 1.7000016100754012,
+    "rms_mm": 1.4940359156172433e-05,
+    "triangles": 72,
+    "expected_tangent_z_mm": [
+      0,
+      -4
+    ],
+    "axis_error_mm": 1.129566969814727e-05,
+    "step_pilot_axis_tangent_z_mm": [
+      1.8617299576013347e-15,
+      -4.0
+    ]
+  },
+  {
+    "angle_deg": 315,
+    "centre_tangent_z_mm": [
+      -2.7390362166892888e-06,
+      -4.000006929338767
+    ],
+    "radius_mm": 1.700000818278912,
+    "rms_mm": 7.523923569475453e-06,
+    "triangles": 72,
+    "expected_tangent_z_mm": [
+      0,
+      -4
+    ],
+    "axis_error_mm": 7.45104389694707e-06,
+    "step_pilot_axis_tangent_z_mm": [
+      2.387522504225945e-15,
+      -4.0
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "frame": "D435i color optical",
+  "serial": "233622076974",
+  "joint_samples": 0,
+  "motion_allowed": false,
+  "objects": [
+    {
+      "color": "orange",
+      "bbox_px": [
+        265,
+        361,
+        39,
+        42
+      ],
+      "visible_top_extent_mm": [
+        15.4,
+        30.7
+      ],
+      "height_mm": 28.5,
+      "center_camera_mm": [
+        -127.1,
+        123.7,
+        547.5
+      ],
+      "nearby_pixels": 172
+    },
+    {
+      "color": "red",
+      "bbox_px": [
+        310,
+        377,
+        46,
+        39
+      ],
+      "visible_top_extent_mm": [
+        20.0,
+        37.6
+      ],
+      "height_mm": 25.5,
+      "center_camera_mm": [
+        -83.6,
+        132.2,
+        531.0
+      ],
+      "nearby_pixels": 191
+    },
+    {
+      "color": "purple",
+      "bbox_px": [
+        294,
+        326,
+        32,
+        31
+      ],
+      "visible_top_extent_mm": [
+        27.5,
+        32.0
+      ],
+      "height_mm": 26.0,
+      "center_camera_mm": [
+        -122.3,
+        99.3,
+        633.7
+      ],
+      "nearby_pixels": 158
+    }
+  ]
+}

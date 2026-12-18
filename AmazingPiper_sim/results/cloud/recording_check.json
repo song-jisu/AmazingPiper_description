@@ -1,0 +1,46 @@
+[
+  {
+    "roi_xywh": [
+      598,
+      373,
+      20,
+      14
+    ],
+    "pixels": 219,
+    "motion_allowed": false,
+    "coverage": "side_visibility"
+  },
+  {
+    "roi_xywh": [
+      734,
+      416,
+      33,
+      29
+    ],
+    "pixels": 686,
+    "motion_allowed": false,
+    "coverage": "opposing_normals"
+  },
+  {
+    "roi_xywh": [
+      788,
+      570,
+      38,
+      37
+    ],
+    "pixels": 938,
+    "motion_allowed": false,
+    "coverage": "opposing_normals"
+  },
+  {
+    "roi_xywh": [
+      960,
+      591,
+      52,
+      45
+    ],
+    "pixels": 1380,
+    "motion_allowed": false,
+    "coverage": "opposing_normals"
+  }
+]

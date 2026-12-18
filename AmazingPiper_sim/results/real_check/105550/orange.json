@@ -1,0 +1,25 @@
+{
+  "objects": [
+    {
+      "bbox_px": [
+        540,
+        453,
+        22,
+        15
+      ],
+      "height_mm": 26.1,
+      "top_mm": [
+        24.0,
+        30.9
+      ],
+      "camera_mm": [
+        166.2,
+        299.0,
+        825.3
+      ],
+      "valid_fraction": 0.9
+    }
+  ],
+  "frame": "camera",
+  "motion_allowed": false
+}

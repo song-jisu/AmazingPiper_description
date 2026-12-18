@@ -1,0 +1,70 @@
+{
+  "model": "AmazingPiper.urdf",
+  "cases": {
+    "block": {
+      "passed": false,
+      "final_mm": 7.606028307183266e-08,
+      "min_hold_mm": 7.598291787425104e-08,
+      "max_loop_mm": 0.14916943511243724,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "early_contact",
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    "cylinder": {
+      "passed": false,
+      "final_mm": -0.00010581221115274486,
+      "min_hold_mm": -0.0003300765656147342,
+      "max_loop_mm": 0.11206454306687669,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "early_contact",
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    "sphere": {
+      "passed": false,
+      "final_mm": 6.244067762839478e-10,
+      "min_hold_mm": 6.244067762839478e-10,
+      "max_loop_mm": 0.14515409598712214,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "early_contact",
+        "table_support"
+      ],
+      "hold_s": 0.65
+    },
+    "wide": "no_commands",
+    "cube": {
+      "passed": false,
+      "final_mm": 7.606033164408998e-08,
+      "min_hold_mm": 7.605991357573227e-08,
+      "max_loop_mm": 0.18428796533210876,
+      "dual_fraction": 0.0,
+      "mean_normal_N": [
+        0.0,
+        0.0
+      ],
+      "forbidden_contacts": [
+        "early_contact",
+        "table_support"
+      ],
+      "hold_s": 0.65
+    }
+  }
+}

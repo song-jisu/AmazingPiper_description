@@ -1,0 +1,1 @@
+{"click":[[614,481],[614,500]],"pixels":[[445,428],[666,403],[736,653],[430,692]],"world_mm":[[-160,-150],[-160,150],[160,150],[160,-150]],"truth_mm":[-50,50],"crop":[310,322,864,720],"note":"Manual black corners. ID 0 upper right in image is user upper left, ID 2 lower left in user coordinates."}

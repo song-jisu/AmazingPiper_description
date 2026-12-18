@@ -1,0 +1,8 @@
+0.029 0.077 18 {'passed': False, 'reason': 'IK'}
+0.029 0.077 22 {'passed': False, 'reason': 'IK'}
+0.029 0.083 18 {'passed': False, 'final_mm': 7.606037123102181e-08, 'min_hold_mm': 7.606037075668336e-08, 'max_loop_mm': 0.0399635289792461, 'dual_fraction': 0.0, 'mean_normal_N': [0.0, 0.0], 'forbidden_contacts': ['table_support'], 'hold_s': 0.65}
+0.029 0.083 22 {'passed': True, 'final_mm': 60.686910667779905, 'min_hold_mm': 60.686910667779905, 'max_loop_mm': 0.11117488848987668, 'dual_fraction': 1.0, 'mean_normal_N': [1.5273907897677665, 1.2956872520816987], 'forbidden_contacts': [], 'hold_s': 0.65}
+0.032 0.077 18 {'passed': False, 'reason': 'IK'}
+0.032 0.077 22 {'passed': False, 'reason': 'IK'}
+0.032 0.083 18 {'passed': True, 'final_mm': 60.438423707914154, 'min_hold_mm': 60.438423707914154, 'max_loop_mm': 0.0641897591186975, 'dual_fraction': 1.0, 'mean_normal_N': [0.7421625855317955, 0.649317897994677], 'forbidden_contacts': [], 'hold_s': 0.65}
+0.032 0.083 22 {'passed': True, 'final_mm': 61.33131391320925, 'min_hold_mm': 61.33131391320925, 'max_loop_mm': 0.13615656056796943, 'dual_fraction': 1.0, 'mean_normal_N': [2.145388685318409, 2.035005967006763], 'forbidden_contacts': [], 'hold_s': 0.65}

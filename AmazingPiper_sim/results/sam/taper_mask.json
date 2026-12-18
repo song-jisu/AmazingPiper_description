@@ -1,0 +1,14 @@
+{
+  "sam": {
+    "checkpoint": "sam_vit_b_01ec64.pth",
+    "device": "cuda",
+    "prompt_xy": [
+      510,
+      263
+    ],
+    "sam_score": 0.9950087666511536,
+    "pixels": 1205
+  },
+  "cube_fit": null,
+  "motion_allowed": false
+}

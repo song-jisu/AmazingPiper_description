@@ -1,0 +1,82 @@
+{
+  "apertures_mm": {
+    "-12": 96.58470902432994,
+    "-24": 125.04392672005596
+  },
+  "candidates": [
+    {
+      "yaw_deg": -0.03989203274249037,
+      "width_mm": 51.12330988049507,
+      "offset_mm": 70.0,
+      "opening_deg": -12,
+      "reject": "arm_ik"
+    },
+    {
+      "yaw_deg": -0.03989203274249037,
+      "width_mm": 51.12330988049507,
+      "offset_mm": 77.0,
+      "opening_deg": -12,
+      "reject": "arm_ik"
+    },
+    {
+      "yaw_deg": -0.03989203274249037,
+      "width_mm": 51.12330988049507,
+      "offset_mm": 83.0,
+      "opening_deg": -12,
+      "reject": "arm_ik"
+    },
+    {
+      "yaw_deg": 89.96010796725749,
+      "width_mm": 51.51937156915665,
+      "offset_mm": 70.0,
+      "opening_deg": -12,
+      "reject": "arm_ik"
+    },
+    {
+      "yaw_deg": 89.96010796725749,
+      "width_mm": 51.51937156915665,
+      "offset_mm": 77.0,
+      "opening_deg": -12,
+      "reject": "arm_ik"
+    },
+    {
+      "yaw_deg": 89.96010796725749,
+      "width_mm": 51.51937156915665,
+      "offset_mm": 83.0,
+      "opening_deg": -12,
+      "reject": "arm_ik"
+    }
+  ],
+  "urdf": "AmazingPiper.urdf",
+  "estimated_center_m": [
+    0.39020270109176636,
+    0.07969725131988525,
+    0.009940958842193096
+  ],
+  "estimated_shape": [
+    "box",
+    [
+      0.025561654940247536,
+      0.025759685784578323,
+      0.024940958842193096
+    ],
+    -0.0006962473166700136
+  ],
+  "selected": null,
+  "execution": "rejected",
+  "validation_scene": {
+    "xy": [
+      0.39,
+      0.08
+    ],
+    "spec": [
+      "box",
+      [
+        0.025,
+        0.025,
+        0.025
+      ],
+      0.0
+    ]
+  }
+}

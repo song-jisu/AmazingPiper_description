@@ -1,0 +1,234 @@
+{
+  "status": "GENERATED_AND_REOPENED_IN_OPENCASCADE",
+  "revision": "radial_screws_and_bottom_driver_access",
+  "units": "mm",
+  "mating_plane_distance_mm": 50,
+  "overall_height_mm": 56,
+  "board_clearance_mm": [
+    48,
+    12,
+    15
+  ],
+  "cable_hole_mm": [
+    10,
+    5
+  ],
+  "parts": 2,
+  "board_support_location": "Detachable lower Piper flange; two resting crossbars, four risers; no board enclosure",
+  "board_end_contact_slice_volumes_mm3": [
+    0.3737664194689879,
+    0.3737664194689884
+  ],
+  "overlap_volumes_mm3": {
+    "frame_flange": 0.0,
+    "frame_board": 0.0,
+    "flange_board": 0.0
+  },
+  "piper_radial_holes": [
+    {
+      "angle_deg": 45,
+      "axis_z_mm": -3.5,
+      "pilot_diameter_mm": 2.5,
+      "entry_nominal_diameter_mm": 3.1,
+      "pilot_probe_interference_mm3": 0.0,
+      "external_driver_d4_interference_mm3": 0.0
+    },
+    {
+      "angle_deg": 135,
+      "axis_z_mm": -3.5,
+      "pilot_diameter_mm": 2.5,
+      "entry_nominal_diameter_mm": 3.1,
+      "pilot_probe_interference_mm3": 0.0,
+      "external_driver_d4_interference_mm3": 0.0
+    },
+    {
+      "angle_deg": 225,
+      "axis_z_mm": -3.5,
+      "pilot_diameter_mm": 2.5,
+      "entry_nominal_diameter_mm": 3.1,
+      "pilot_probe_interference_mm3": 0.0,
+      "external_driver_d4_interference_mm3": 0.0
+    },
+    {
+      "angle_deg": 315,
+      "axis_z_mm": -3.5,
+      "pilot_diameter_mm": 2.5,
+      "entry_nominal_diameter_mm": 3.1,
+      "pilot_probe_interference_mm3": 0.0,
+      "external_driver_d4_interference_mm3": 0.0
+    }
+  ],
+  "hand_driver_access": {
+    "hand_holes": [
+      {
+        "x": -16.08693330549,
+        "y": -13.49853980341,
+        "angle_deg": -140.00000000000034,
+        "frame_collision_mm3": {
+          "shaft_d4_z6p1_to43": 0.0,
+          "holder_d8_z6p1_to40": 0.0,
+          "head_clearance_d5p5_z43_to46": 0.0
+        }
+      },
+      {
+        "x": -16.08693330549,
+        "y": 13.498539803417,
+        "angle_deg": 139.99999999998573,
+        "frame_collision_mm3": {
+          "shaft_d4_z6p1_to43": 0.0,
+          "holder_d8_z6p1_to40": 0.0,
+          "head_clearance_d5p5_z43_to46": 0.0
+        }
+      },
+      {
+        "x": -10.49999999999,
+        "y": -18.18653347947,
+        "angle_deg": -119.99999999998076,
+        "frame_collision_mm3": {
+          "shaft_d4_z6p1_to43": 0.0,
+          "holder_d8_z6p1_to40": 0.0,
+          "head_clearance_d5p5_z43_to46": 0.0
+        }
+      },
+      {
+        "x": -10.49999999999,
+        "y": 18.186533479548,
+        "angle_deg": 119.99999999987435,
+        "frame_collision_mm3": {
+          "shaft_d4_z6p1_to43": 0.0,
+          "holder_d8_z6p1_to40": 0.0,
+          "head_clearance_d5p5_z43_to46": 0.0
+        }
+      },
+      {
+        "x": -3.646611731003,
+        "y": -20.68096281333,
+        "angle_deg": -99.99999999995829,
+        "frame_collision_mm3": {
+          "shaft_d4_z6p1_to43": 0.0,
+          "holder_d8_z6p1_to40": 0.0,
+          "head_clearance_d5p5_z43_to46": 0.0
+        }
+      },
+      {
+        "x": -3.646611731003,
+        "y": 20.680962813128,
+        "angle_deg": 100.000000000054,
+        "frame_collision_mm3": {
+          "shaft_d4_z6p1_to43": 0.0,
+          "holder_d8_z6p1_to40": 0.0,
+          "head_clearance_d5p5_z43_to46": 0.0
+        }
+      },
+      {
+        "x": 19.733545036507,
+        "y": -7.18242300984,
+        "angle_deg": -19.999999999999726,
+        "frame_collision_mm3": {
+          "shaft_d4_z6p1_to43": 0.0,
+          "holder_d8_z6p1_to40": 0.0,
+          "head_clearance_d5p5_z43_to46": 0.0
+        }
+      },
+      {
+        "x": 19.733545036507,
+        "y": 7.182423009838,
+        "angle_deg": 19.999999999994596,
+        "frame_collision_mm3": {
+          "shaft_d4_z6p1_to43": 0.0,
+          "holder_d8_z6p1_to40": 0.0,
+          "head_clearance_d5p5_z43_to46": 0.0
+        }
+      },
+      {
+        "x": 21.000000000003,
+        "y": -6.608099484273e-13,
+        "angle_deg": -1.8029343383398322e-12,
+        "frame_collision_mm3": {
+          "shaft_d4_z6p1_to43": 0.0,
+          "holder_d8_z6p1_to40": 0.0,
+          "head_clearance_d5p5_z43_to46": 0.0
+        }
+      }
+    ],
+    "piper_axial_holes": [
+      {
+        "x": -18.031222920256962,
+        "y": -18.031222920256962,
+        "clear_diameter_test_mm": 2.8,
+        "collision_mm3": 0.0
+      },
+      {
+        "x": -18.031222920256962,
+        "y": 18.031222920256962,
+        "clear_diameter_test_mm": 2.8,
+        "collision_mm3": 0.0
+      },
+      {
+        "x": 18.031222920256962,
+        "y": -18.031222920256962,
+        "clear_diameter_test_mm": 2.8,
+        "collision_mm3": 0.0
+      },
+      {
+        "x": 18.031222920256962,
+        "y": 18.031222920256962,
+        "clear_diameter_test_mm": 2.8,
+        "collision_mm3": 0.0
+      }
+    ],
+    "assembly_assumption": "Piper flange and board removed; access from open bottom. Only adapter geometry checked; real hand screw type/geometry not provided."
+  },
+  "assembly_order": [
+    "Attach Amazing Hand to open frame from below, with lower flange and board removed",
+    "Install lower flange on Piper; its four radial screws are accessible from outside",
+    "Join open frame to lower flange using the four separate service fasteners",
+    "Slide board in through side window onto the two rests; route cable"
+  ],
+  "driver_envelope": {
+    "shaft_diameter_mm": 4,
+    "holder_diameter_mm": 8,
+    "shaft_z_mm": [
+      6.1,
+      43
+    ],
+    "holder_z_mm": [
+      6.1,
+      40
+    ],
+    "assumed_screw_head_clearance_diameter_mm": 5.5,
+    "assumed_screw_head_z_mm": [
+      43,
+      46
+    ],
+    "caution": "Adapter-only clearance model. Real screw head/drive dimensions and actual hand assembly were not supplied. Use a long slim driver; assembled lower flange and board block bottom access."
+  },
+  "thread_note": "Original radial pilot ID2.5 reproduced. Helical threads are not modeled; M3 tapping or an appropriate printed-thread process is required if using M3 fasteners.",
+  "step_files": {
+    "01_Open_frame.step": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 25203.989280646852,
+      "roundtrip_volume_error_mm3": 0.00015035180695122108,
+      "roundtrip_bounds_error_mm": 0.0,
+      "size_bytes": 778104
+    },
+    "02_Piper_flange_with_supports.step": {
+      "valid": true,
+      "solid_count": 1,
+      "volume_mm3": 22636.702956256602,
+      "roundtrip_volume_error_mm3": 1.2364871508907527e-06,
+      "roundtrip_bounds_error_mm": 0.0,
+      "size_bytes": 853399
+    },
+    "Piper_AmazingHand_50mm_access.step": {
+      "valid": true,
+      "solid_count": 2,
+      "volume_mm3": 47840.69223690349,
+      "roundtrip_volume_error_mm3": 0.00014911533799022436,
+      "roundtrip_bounds_error_mm": 0.0,
+      "size_bytes": 1657273
+    }
+  },
+  "physical_validation": "No physical tool, screw or strength test performed"
+}

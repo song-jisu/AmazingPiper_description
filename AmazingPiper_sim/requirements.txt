@@ -1,0 +1,15 @@
+glfw==2.11.1
+imageio-ffmpeg==0.8.2
+mujoco==4.2.0
+mujoco-core==4.2.0
+mujoco-studio==4.2.0
+mujoco-studio-wasm==4.2.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+PyOpenGL==4.0.0
+scipy==1.18.1
+trimesh==5.2.5
+websockets==17.4
+networkx==3.7
+manifold3d==4.0.0

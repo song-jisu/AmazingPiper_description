@@ -1,0 +1,2 @@
+block 1 {'passed': True, 'final_mm': 60.21364729999411, 'min_hold_mm': 60.21364729999411, 'max_loop_mm': 0.11503479193413059, 'dual_fraction': 1.0, 'mean_normal_N': [1.6843516885238652, 1.6138840478914063], 'forbidden_contacts': [], 'hold_s': 0.65}
+cube 0 {'passed': True, 'final_mm': 73.49296881185047, 'min_hold_mm': 73.49296881185047, 'max_loop_mm': 0.15731783069419547, 'dual_fraction': 1.0, 'mean_normal_N': [2.50684331896861, 2.5914433475576066], 'forbidden_contacts': [], 'hold_s': 0.65}
